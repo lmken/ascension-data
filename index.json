@@ -13,9 +13,9 @@
   "change",
   "date"
  ],
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "about": "Ascension (ascension.fyi) ranks consumer AI apps on one blended App Store and Google Play leaderboard, built from public store charts in 9 countries and updated daily at around 6 AM ET. Paid placements are always labeled and never change ranks. The data is free to reuse with credit under CC BY 4.0.",
- "citation": "Data powered by Ascension (ascension.fyi), ranks as of Nov 29, 2026.",
+ "citation": "Data powered by Ascension (ascension.fyi), ranks as of Nov 30, 2026.",
  "scheme": {
   "daily": "https://ascension.fyi/data/daily/YYYY-MM-DD.{csv,json}",
   "daily_latest": "https://ascension.fyi/data/daily/latest.{csv,json}",
@@ -24,200 +24,206 @@
  },
  "daily": [
   {
+   "date": "2026-11-30",
+   "rows": 796,
+   "csv": "https://ascension.fyi/data/daily/2026-11-30.csv",
+   "json": "https://ascension.fyi/data/daily/2026-11-30.json"
+  },
+  {
    "date": "2026-11-29",
-   "rows": 816,
+   "rows": 799,
    "csv": "https://ascension.fyi/data/daily/2026-11-29.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-29.json"
   },
   {
    "date": "2026-11-27",
-   "rows": 833,
+   "rows": 816,
    "csv": "https://ascension.fyi/data/daily/2026-11-27.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-27.json"
   },
   {
    "date": "2026-11-26",
-   "rows": 844,
+   "rows": 826,
    "csv": "https://ascension.fyi/data/daily/2026-11-26.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-26.json"
   },
   {
    "date": "2026-11-25",
-   "rows": 846,
+   "rows": 828,
    "csv": "https://ascension.fyi/data/daily/2026-11-25.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-25.json"
   },
   {
    "date": "2026-11-24",
-   "rows": 851,
+   "rows": 833,
    "csv": "https://ascension.fyi/data/daily/2026-11-24.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-24.json"
   },
   {
    "date": "2026-11-23",
-   "rows": 854,
+   "rows": 836,
    "csv": "https://ascension.fyi/data/daily/2026-11-23.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-23.json"
   },
   {
    "date": "2026-11-22",
-   "rows": 857,
+   "rows": 841,
    "csv": "https://ascension.fyi/data/daily/2026-11-22.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-22.json"
   },
   {
    "date": "2026-11-21",
-   "rows": 865,
+   "rows": 849,
    "csv": "https://ascension.fyi/data/daily/2026-11-21.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-21.json"
   },
   {
    "date": "2026-11-20",
-   "rows": 873,
+   "rows": 856,
    "csv": "https://ascension.fyi/data/daily/2026-11-20.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-20.json"
   },
   {
    "date": "2026-11-19",
-   "rows": 879,
+   "rows": 860,
    "csv": "https://ascension.fyi/data/daily/2026-11-19.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-19.json"
   },
   {
    "date": "2026-11-18",
-   "rows": 892,
+   "rows": 874,
    "csv": "https://ascension.fyi/data/daily/2026-11-18.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-18.json"
   },
   {
    "date": "2026-11-17",
-   "rows": 897,
+   "rows": 880,
    "csv": "https://ascension.fyi/data/daily/2026-11-17.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-17.json"
   },
   {
    "date": "2026-11-16",
-   "rows": 890,
+   "rows": 872,
    "csv": "https://ascension.fyi/data/daily/2026-11-16.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-16.json"
   },
   {
    "date": "2026-11-15",
-   "rows": 888,
+   "rows": 871,
    "csv": "https://ascension.fyi/data/daily/2026-11-15.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-15.json"
   },
   {
    "date": "2026-11-14",
-   "rows": 894,
+   "rows": 875,
    "csv": "https://ascension.fyi/data/daily/2026-11-14.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-14.json"
   },
   {
    "date": "2026-11-13",
-   "rows": 892,
+   "rows": 874,
    "csv": "https://ascension.fyi/data/daily/2026-11-13.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-13.json"
   },
   {
    "date": "2026-11-12",
-   "rows": 908,
+   "rows": 891,
    "csv": "https://ascension.fyi/data/daily/2026-11-12.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-12.json"
   },
   {
    "date": "2026-11-11",
-   "rows": 897,
+   "rows": 878,
    "csv": "https://ascension.fyi/data/daily/2026-11-11.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-11.json"
   },
   {
    "date": "2026-11-10",
-   "rows": 904,
+   "rows": 885,
    "csv": "https://ascension.fyi/data/daily/2026-11-10.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-10.json"
   },
   {
    "date": "2026-11-09",
-   "rows": 912,
+   "rows": 892,
    "csv": "https://ascension.fyi/data/daily/2026-11-09.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-09.json"
   },
   {
    "date": "2026-11-08",
-   "rows": 906,
+   "rows": 888,
    "csv": "https://ascension.fyi/data/daily/2026-11-08.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-08.json"
   },
   {
    "date": "2026-11-07",
-   "rows": 918,
+   "rows": 899,
    "csv": "https://ascension.fyi/data/daily/2026-11-07.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-07.json"
   },
   {
    "date": "2026-11-06",
-   "rows": 928,
+   "rows": 910,
    "csv": "https://ascension.fyi/data/daily/2026-11-06.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-06.json"
   },
   {
    "date": "2026-11-05",
-   "rows": 925,
+   "rows": 907,
    "csv": "https://ascension.fyi/data/daily/2026-11-05.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-05.json"
   },
   {
    "date": "2026-11-04",
-   "rows": 937,
+   "rows": 919,
    "csv": "https://ascension.fyi/data/daily/2026-11-04.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-04.json"
   },
   {
    "date": "2026-11-03",
-   "rows": 955,
+   "rows": 937,
    "csv": "https://ascension.fyi/data/daily/2026-11-03.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-03.json"
   },
   {
    "date": "2026-11-02",
-   "rows": 944,
+   "rows": 925,
    "csv": "https://ascension.fyi/data/daily/2026-11-02.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-02.json"
   },
   {
    "date": "2026-11-01",
-   "rows": 944,
+   "rows": 926,
    "csv": "https://ascension.fyi/data/daily/2026-11-01.csv",
    "json": "https://ascension.fyi/data/daily/2026-11-01.json"
   },
   {
    "date": "2026-10-31",
-   "rows": 950,
+   "rows": 931,
    "csv": "https://ascension.fyi/data/daily/2026-10-31.csv",
    "json": "https://ascension.fyi/data/daily/2026-10-31.json"
   },
   {
    "date": "2026-10-30",
-   "rows": 946,
+   "rows": 928,
    "csv": "https://ascension.fyi/data/daily/2026-10-30.csv",
    "json": "https://ascension.fyi/data/daily/2026-10-30.json"
   },
   {
    "date": "2026-10-29",
-   "rows": 964,
+   "rows": 947,
    "csv": "https://ascension.fyi/data/daily/2026-10-29.csv",
    "json": "https://ascension.fyi/data/daily/2026-10-29.json"
   },
   {
    "date": "2026-10-28",
-   "rows": 983,
+   "rows": 964,
    "csv": "https://ascension.fyi/data/daily/2026-10-28.csv",
    "json": "https://ascension.fyi/data/daily/2026-10-28.json"
   },
   {
    "date": "2026-10-27",
-   "rows": 1005,
+   "rows": 986,
    "csv": "https://ascension.fyi/data/daily/2026-10-27.csv",
    "json": "https://ascension.fyi/data/daily/2026-10-27.json"
   },

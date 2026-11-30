@@ -556,128 +556,128 @@
   },
   {
    "rank": 77,
-   "app": "Gauth: AI Study Companion",
-   "platform": "ios+android",
-   "change": 1,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 78,
-   "app": "Speak English with Loora AI",
-   "platform": "ios+android",
-   "change": -1,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 79,
-   "app": "Praktika – AI Language Tutor",
-   "platform": "ios+android",
-   "change": 0,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 80,
    "app": "Genspark AI Workspace",
    "platform": "ios+android",
    "change": 0,
    "date": "2026-10-26"
   },
   {
-   "rank": 81,
+   "rank": 78,
    "app": "Chatbot AI Assistant - Genie",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 79,
+   "app": "Hypic - Photo Editor & AI Art",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 80,
+   "app": "Summary - AI Note Taker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 81,
+   "app": "DanceHit: AI Dance Generator",
    "platform": "ios+android",
    "change": 1,
    "date": "2026-10-26"
   },
   {
    "rank": 82,
-   "app": "Astra AI: Study & Exam Prep",
-   "platform": "ios+android",
-   "change": 4,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 83,
-   "app": "Photoroom: AI Photo Editor",
-   "platform": "ios+android",
-   "change": -2,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 84,
-   "app": "Translator GO: AI Translate",
-   "platform": "ios+android",
-   "change": 1,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 85,
-   "app": "Hypic - Photo Editor & AI Art",
-   "platform": "ios+android",
-   "change": -2,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 86,
-   "app": "Summary - AI Note Taker",
-   "platform": "ios+android",
-   "change": -2,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 87,
-   "app": "DanceHit: AI Dance Generator",
-   "platform": "ios+android",
-   "change": 3,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 88,
-   "app": "ChatBox - AI Chat with Chatbot",
-   "platform": "ios+android",
-   "change": -1,
-   "date": "2026-10-26"
-  },
-  {
-   "rank": 89,
    "app": "Venice AI",
    "platform": "ios+android",
    "change": -1,
    "date": "2026-10-26"
   },
   {
-   "rank": 90,
-   "app": "Vincen - Your Super AI Agent",
+   "rank": 83,
+   "app": "Dance AI: AI Dance Video Maker",
    "platform": "ios+android",
-   "change": 34,
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 84,
+   "app": "Voices AI: Voice Changer",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 85,
+   "app": "Gauth: AI Study Companion",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 86,
+   "app": "Speak English with Loora AI",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 87,
+   "app": "Praktika – AI Language Tutor",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 88,
+   "app": "Astra AI: Study & Exam Prep",
+   "platform": "ios+android",
+   "change": 2,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 89,
+   "app": "Photoroom: AI Photo Editor",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-10-26"
+  },
+  {
+   "rank": 90,
+   "app": "Translator GO: AI Translate",
+   "platform": "ios+android",
+   "change": -1,
    "date": "2026-10-26"
   },
   {
    "rank": 91,
-   "app": "Chat Smith: AI Chatbot & Agent",
+   "app": "ChatBox - AI Chat with Chatbot",
    "platform": "ios+android",
-   "change": -2,
+   "change": 0,
    "date": "2026-10-26"
   },
   {
    "rank": 92,
-   "app": "GIO: AI Headshot Generator",
+   "app": "Vincen - Your Super AI Agent",
    "platform": "ios+android",
-   "change": 0,
+   "change": 32,
    "date": "2026-10-26"
   },
   {
    "rank": 93,
-   "app": "Dance AI: AI Dance Video Maker",
+   "app": "Chat Smith: AI Chatbot & Agent",
    "platform": "ios+android",
-   "change": -2,
+   "change": -1,
    "date": "2026-10-26"
   },
   {
    "rank": 94,
-   "app": "Voices AI: Voice Changer",
+   "app": "GIO: AI Headshot Generator",
    "platform": "ios+android",
-   "change": 0,
+   "change": -1,
    "date": "2026-10-26"
   },
   {
@@ -691,7 +691,7 @@
    "rank": 96,
    "app": "ChatLLM: AI Chat, Bot & Agent",
    "platform": "ios+android",
-   "change": -3,
+   "change": -2,
    "date": "2026-10-26"
   },
   {
