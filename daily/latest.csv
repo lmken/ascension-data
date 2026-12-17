@@ -1,805 +1,792 @@
 rank,app,platform,change,date
-1,ChatGPT,ios+android,0,2026-12-16
-2,Google Gemini,ios+android,0,2026-12-16
-3,Grok,ios+android,0,2026-12-16
-4,Claude by Anthropic,ios+android,0,2026-12-16
-5,Muse from Meta,ios+android,0,2026-12-16
-6,Suno - AI Music & Songs Maker,ios+android,0,2026-12-16
-7,Meta AI,ios+android,1,2026-12-16
-8,Microsoft Copilot,ios+android,-1,2026-12-16
-9,Emochi: Chat With Character,android,0,2026-12-16
-10,Perplexity - Ask Anything,ios+android,0,2026-12-16
-11,VibeShort: AI Short Dramas,ios+android,0,2026-12-16
-12,Remini - AI Photo Enhancer,ios+android,0,2026-12-16
-13,Knowunity: AI Study & Homework,ios+android,0,2026-12-16
-14,Kling AI: AI Image&Video Maker,ios+android,0,2026-12-16
-15,Seekee - AI Search & Assistant,android,0,2026-12-16
-16,Supernova AI: Spoken English,ios+android,0,2026-12-16
-17,ElevenLabs: AI Voice Generator,ios+android,1,2026-12-16
-18,AI Chatbot - Nova,ios+android,-1,2026-12-16
-19,Gemini Notebook,android,0,2026-12-16
-20,"Manus AI: Video, Slides & Apps",ios+android,0,2026-12-16
-21,zeta - AI Story Chat,ios+android,1,2026-12-16
-22,Mivora AI-Video & Image Maker,android,-1,2026-12-16
-23,Cantina: AI Video & Characters,ios,38,2026-12-16
-24,AI Music Video Maker - Mivi,android,-1,2026-12-16
-25,Luzia: AI Assistant & Chat,ios+android,0,2026-12-16
-26,Hailuo AI: Image&Video Maker,android,-2,2026-12-16
-27,BabyGenie - AI Baby Generator,android,-1,2026-12-16
-28,Grok Bot,ios+android,-1,2026-12-16
-29,Google Flow,android,-1,2026-12-16
-30,Speak: Language Learning,ios+android,-1,2026-12-16
-31,Moises: The Musician's AI App,android,0,2026-12-16
-32,Dola: Smart AI Assistant,ios+android,-2,2026-12-16
-33,Chatbot App - AI Assistant,ios+android,0,2026-12-16
-34,Facetune: Photo & Video Editor,ios,-2,2026-12-16
-35,Gauth: AI Study Companion,ios+android,-1,2026-12-16
-36,Refoto: AI Image & Video Maker,android,-1,2026-12-16
-37,Equal AI - Call Assistant,ios+android,0,2026-12-16
-38,PixVerse: AI Video Generator,android,-2,2026-12-16
-39,Tipsy: Live Your Story,android,-1,2026-12-16
-40,Chat AI: Ask Agent Anything,ios+android,0,2026-12-16
-41,Chai: Chat AI Platform,android,-2,2026-12-16
-42,Praktika – AI Language Tutor,ios+android,-1,2026-12-16
-43,MiraiMind - Create Your Own AI,android,-1,2026-12-16
-44,"Character AI: Chat, Talk, Text",ios+android,3,2026-12-16
-45,ChatGO - AI Chat Assistant,android,-2,2026-12-16
-46,Chatbot AI Assistant - Genie,ios+android,-2,2026-12-16
-47,Photoroom: AI Photo & Video,ios+android,-1,2026-12-16
-48,Talkie: Creative AI Community,android,0,2026-12-16
-49,Donna AI Song & Music Maker,ios+android,0,2026-12-16
-50,DeepSeek - AI Assistant,ios+android,2,2026-12-16
-51,Astra AI: Study & Exam Prep,ios+android,0,2026-12-16
-52,Enjoy - AI Town,android,2,2026-12-16
-53,Color Pop: AI Coloring Book,ios,-3,2026-12-16
-54,Alice AI,android,1,2026-12-16
-55,Zuvia AI - Video Art Maker,android,7,2026-12-16
-56,Filmigo: AI Video Maker,android,0,2026-12-16
-57,Joko | Shopping IA & cashback,ios,-4,2026-12-16
-58,Open Chat - AI bot app,android,0,2026-12-16
-59,Shots - AI Photo & Video Maker,android,-2,2026-12-16
-60,AI Video Generator - Clips AI,android,-1,2026-12-16
-61,AI Video - AI Video Generator,ios+android,-1,2026-12-16
-62,Speak English with Loora AI,ios+android,2,2026-12-16
-63,AI Home Design: Interior DecAI,android,0,2026-12-16
-64,Afizzy - AI Character Chat,ios+android,5,2026-12-16
-65,Qwen - Alibaba AI Assistant,ios+android,2,2026-12-16
-66,Phant AI: AI Video&image Maker,android,-1,2026-12-16
-67,Beatron - AI Music Maker,ios+android,1,2026-12-16
-68,ChatOn - AI Chat Bot Assistant,ios+android,-2,2026-12-16
-69,AI Song Maker: Soniva Music,ios+android,1,2026-12-16
-70,Swerve: AI Chat & Stories,ios,2,2026-12-16
-71,"AI Photo Video Maker, Enhancer",android,4,2026-12-16
-72,Summary - AI Note Taker,ios+android,1,2026-12-16
-73,Translate AI - Live Translator,android,1,2026-12-16
-74,HeyGen: AI Video Generator,ios+android,2,2026-12-16
-75,AI Chatbot & Assistant - Jimmy,android,5,2026-12-16
-76,PhotoBoost - AI Photo Enhancer,android,7,2026-12-16
-77,Stimuler AI: English Fluency,android,7,2026-12-16
-78,Dulci: AI Interactive Story,android,0,2026-12-16
-79,EMOCHI World: AI Story Chat,ios,-2,2026-12-16
-80,AI Video Generator: Collart AI,android,1,2026-12-16
-81,EcoGPT,ios+android,-2,2026-12-16
-82,Chatbot AI - Search Assistant,android,0,2026-12-16
-83,WHIF: Romance & BL AI Chat,ios+android,7,2026-12-16
-84,Pixelcut: AI Photo & Video,ios+android,1,2026-12-16
-85,Hypic - Photo Editor & AI Art,ios+android,2,2026-12-16
-86,AI Catch: AI Video Generator,android,0,2026-12-16
-87,Captions: AI Edits Your Video,ios,2,2026-12-16
-88,Cal AI - Calorie Tracker,ios+android,0,2026-12-16
-89,Pocket - AI Personal Assistant,ios,90,2026-12-16
-90,Leonardo.Ai - Image Generator,ios+android,2,2026-12-16
-91,AI Photo Generator: Muselab AI,android,0,2026-12-16
-92,Transcribe Audio To Text,android,2,2026-12-16
-93,Wilgo IA n°1 - Quiz Révision,ios,0,2026-12-16
-94,Grammarly: AI Keyboard & Voice,ios+android,2,2026-12-16
-95,Voices AI: Voice Changer,ios+android,0,2026-12-16
-96,HiWaifu: AI Roleplay & Chat,android,5,2026-12-16
-97,AI Video Generator Viddo Maker,android,0,2026-12-16
-98,Pollo AI: AI Video & Image,ios+android,1,2026-12-16
-99,UpFoto - AI Photo Enhancer,android,-1,2026-12-16
-100,AI Video Generator - AI Photo,android,0,2026-12-16
-101,Gamma: AI Slides & PPT Maker,ios+android,1,2026-12-16
-102,Precious: AI Baby Photoshoot,android,2,2026-12-16
-103,Home AI - AI Interior Design,ios+android,2,2026-12-16
-104,Vidix-AI Photo Video Generator,android,2,2026-12-16
-105,AI Song Generator - Jukebox,ios+android,-2,2026-12-16
-106,Hi Translate - Chat translator,android,1,2026-12-16
-107,AI! Chatbot Agent－Ask & Chat,android,1,2026-12-16
-108,Zapia: Personal AI Assistant,ios+android,1,2026-12-16
-109,RepairBuddy: AI Repair & DIY,android,1,2026-12-16
-110,MePic－AI Photo Video Generator,android,-65,2026-12-16
-111,"AI Song Generator, Cover Music",android,1,2026-12-16
-112,AI Chat Assistant – ChatNow,ios,-1,2026-12-16
-113,Ocean AI: AI Chatbot & Ask AI,android,7,2026-12-16
-114,AI Image Generator: ImagineArt,android,-1,2026-12-16
-115,VideoGPT - AI Video Generator,ios+android,-1,2026-12-16
-116,Aspect: AI-Only Social Media,ios+android,-1,2026-12-16
-117,Nerd AI - Tutor & Math Helper,android,7,2026-12-16
-118,Tarteel: AI Quran Memorization,ios+android,-2,2026-12-16
-119,Beat.ly: AI music video maker,android,0,2026-12-16
-120,AI Music Video Generator: Yuna,ios+android,-3,2026-12-16
-121,vivago.ai - AI Image & Video,android,1,2026-12-16
-122,Revive: AI Photo Animator,ios+android,4,2026-12-16
-123,AI Chat・Ask Chatbot Assistant,android,4,2026-12-16
-124,HairGenie: AI Hairstyle Try-On,android,-6,2026-12-16
-125,Dance AI: AI Dance Video Maker,ios+android,3,2026-12-16
-126,"Reface: Face Swap, AI Headshot",android,-1,2026-12-16
-127,Genspark AI Workspace,ios+android,2,2026-12-16
-128,Alta Daily: Digital AI Closet,ios,-5,2026-12-16
-129,Plaud: AI Work Companion,ios+android,-8,2026-12-16
-130,AI Chat - Ask your AI Chatbot,android,0,2026-12-16
-131,Scalio - Run Marketing 24/7,ios+android,0,2026-12-16
-132,WingAI: Your AI Wingman,android,0,2026-12-16
-133,AI Music & Song Generator,android,3,2026-12-16
-134,AI Art Generator，Photo Enhance,android,-1,2026-12-16
-135,DanceHit: AI Dance Generator,ios+android,2,2026-12-16
-136,Live Translator - AI Translate,ios+android,-1,2026-12-16
-137,Sea Soul: AI Chat,android,-3,2026-12-16
-138,"Fantasia: AI chat, Story, Play",android,6,2026-12-16
-139,Runway: AI Image & Video,ios+android,0,2026-12-16
-140,Whispy AI: Create Your Story,ios+android,-2,2026-12-16
-141,Saylo: Your AI Creative World,android,1,2026-12-16
-142,GIO: AI Headshot Generator,ios+android,-1,2026-12-16
-143,MelodyCraft - AI Music Maker,android,0,2026-12-16
-144,Fliki: AI Video Generator,android,5,2026-12-16
-145,Captions AI: Videos Subtitles,android,1,2026-12-16
-146,Citrus 1 Tap Photo Enhancer AI,ios+android,-75,2026-12-16
-147,Mira - AI Chat & Companion,ios+android,3,2026-12-16
-148,Hark Pro,ios+android,-3,2026-12-16
-149,Future Self™: AI Face Aging,android,2,2026-12-16
-150,AI Video Editor - Vidma Cut AI,android,-3,2026-12-16
-151,DancePop - AI Dance Video,android,-11,2026-12-16
-152,Question.AI - Chatbot&Math AI,ios+android,-4,2026-12-16
-153,ModsTune – AI Car Designer,android,0,2026-12-16
-154,AI Voice Chat Bot: Open Wisdom,android,-2,2026-12-16
-155,Google Flow Music: AI Studio,ios+android,2,2026-12-16
-156,Lensa AI: Photo Editor,ios+android,-2,2026-12-16
-157,Deep Think - AI Seek Chatbot,android,2,2026-12-16
-158,Winkit - AI Video Enhancer,android,5,2026-12-16
-159,AI Image Generator: Art Maker,android,8,2026-12-16
-160,ChatBox - AI Agent & Chatbot,ios+android,-5,2026-12-16
-161,Kindroid: Your Personal AI,ios+android,0,2026-12-16
-162,MusicGPT - AI Song Generator,ios+android,-6,2026-12-16
-163,キャラぷ - 物語はキミ次第・AIチャット,ios+android,-5,2026-12-16
-164,Hula - AI Video Generator,android,7,2026-12-16
-165,"Linky AI: Chat, Play, Connect",android,3,2026-12-16
-166,Chacha - AI Anime Chat,ios+android,-4,2026-12-16
-167,Tripo - AI 3D Model Generator,android,-1,2026-12-16
-168,AI Voice Changer・Sound Effects,ios,-4,2026-12-16
-169,Artvilize: AI Video Generator,android,5,2026-12-16
-170,Chatbot - AI Smart Assistant,android,-5,2026-12-16
-171,Cycle AI: Interactive Stories,android,-2,2026-12-16
-172,Vidu - AI Video Generator,android,-12,2026-12-16
-173,AI Phone:Call&Voice Translator,ios,-3,2026-12-16
-174,AI Voice: Text to Speech TTS,android,-2,2026-12-16
-175,Rizz - AI Dating Assistant,android,-2,2026-12-16
-176,Tuni: AI Music Video Maker,ios+android,1,2026-12-16
-177,AI Video Enhancer & Editor,android,-2,2026-12-16
-178,Mervious: AI Photo & Video Art,android,2,2026-12-16
-179,Genora AI – Chat Bot Assistant,ios,-3,2026-12-16
-180,11XScore AI Football,android,1,2026-12-16
-181,Solvely - AI Study Tools,ios,-3,2026-12-16
-182,BodBot AI Personal Trainer,android,5,2026-12-16
-183,Intimate - AI Girlfriend,android,0,2026-12-16
-184,PopMaker – Creator AI Tool,ios+android,1,2026-12-16
-185,ChatGO: AI Chatbot Assistant,android,1,2026-12-16
-186,PixAI: AI Anime Art Generator,android,-2,2026-12-16
-187,Vera Health: AI for Clinicians,ios+android,1,2026-12-16
-188,AI Trendy Photo Editor,ios,2,2026-12-16
-189,Creati：AI Image Video Maker,android,3,2026-12-16
-190,Stemz: AI Tool for Musicians,android,9,2026-12-16
-191,"Melozi: AI Song, Music Maker",android,4,2026-12-16
-192,iris Dating: Find Love with AI,android,13,2026-12-16
-193,AI GPT Generator-Text to Video,android,4,2026-12-16
-194,AI Photo Restore With Music,android,8,2026-12-16
-195,AI Song Generator - Mozart,ios+android,8,2026-12-16
-196,AI Video Generator: 3D AI Mix,android,-2,2026-12-16
-197,AI Video Generator: Livensa,android,-15,2026-12-16
-198,Anijam: AI Video Maker,android,-5,2026-12-16
-199,Adapta One,ios,-10,2026-12-16
-200,AI Video Maker & Photo Editor,android,0,2026-12-16
-201,Vincen - Your Super AI Agent,ios+android,5,2026-12-16
-202,AI Home Design: Interior DecAI,ios,-6,2026-12-16
-203,Sutunes: AI Music & Song Maker,android,-5,2026-12-16
-204,Lumy－AI Photo Video Generator,android,7,2026-12-16
-205,Chat Smith: AI Chatbot & Agent,ios+android,-4,2026-12-16
-206,AI Image Generator - CreArt,android,8,2026-12-16
-207,"AI Photo Video Editor, Enhance",ios,-16,2026-12-16
-208,Aippy: AI Game Maker,android,2,2026-12-16
-209,AI Photo Generator: ARTA,ios,3,2026-12-16
-210,Transkriptor - Speech to Text,ios+android,14,2026-12-16
-211,Poe - Fast AI Chat,android,-2,2026-12-16
-212,Sondo - AI Music Video & AI MV,ios+android,1,2026-12-16
-213,invideo: AI Video Editor,android,5,2026-12-16
-214,Notta-Transcribe Audio to Text,ios+android,-10,2026-12-16
-215,Drma: AI Short Drama Maker,android,-7,2026-12-16
-216,Takallam AI: Learn Arabic,ios,-1,2026-12-16
-217,Venice AI,ios+android,0,2026-12-16
-218,AI Photo Editor - AI Morph,android,11,2026-12-16
-219,Tattoo AI - Tattoo Design,ios+android,18,2026-12-16
-220,AI Song Generator - Zona,android,1,2026-12-16
-221,AI Music Video Generator:Enkio,android,-5,2026-12-16
-222,Captiono: AI Subtitles,android,-2,2026-12-16
-223,Fizzz: AI Chat & Stories,android,0,2026-12-16
-224,FANCLメンバーズ/お買い物・スキンメイト・AI肌測定,android,-2,2026-12-16
-225,Object Removal AI Retouch,ios,-18,2026-12-16
-226,ISEKAI ZERO: Anime AI Roleplay,android,0,2026-12-16
-227,Popia Story: interactive world,android,-8,2026-12-16
-228,Translator GO: AI Translate,ios+android,-1,2026-12-16
-229,AI Video : Generator & Maker,android,2,2026-12-16
-230,Famefy: AI Live Stream & Fans,ios,-5,2026-12-16
-231,Soccer Tips AI - Scouter,android,-1,2026-12-16
-232,Liggo: Respuestas con IA,android,0,2026-12-16
-233,Lovable: Build Apps With AI,ios,1,2026-12-16
-234,"ChatLLM: AI Chat, Bot & Agent",ios+android,-1,2026-12-16
-235,GoPhoto:AI Photo & Video Maker,ios,0,2026-12-16
-236,Posely: AI Car Photo & Video,ios+android,0,2026-12-16
-237,Crushie AI,android,3,2026-12-16
-238,Kiva: AI Product Video & Ads,ios+android,14,2026-12-16
-239,Ball AI - Basketball Training,ios+android,-11,2026-12-16
-240,AI Story Generator Novel Maker,android,2,2026-12-16
-241,AI Chatbot & Design Assistant,ios,5,2026-12-16
-242,AI Video Generator: 3D FlixAI,android,-3,2026-12-16
-243,‎AI Remodel — Interior Design,ios,-2,2026-12-16
-244,Base44: Build Apps with AI,ios+android,1,2026-12-16
-245,Gravl: AI Personal Trainer,ios,-7,2026-12-16
-246,Replit: AI for Work,ios,-3,2026-12-16
-247,Flexi AI Tutor & Homework Help,android,1,2026-12-16
-248,Nexus - AI Video Generator,android,9,2026-12-16
-249,Miuci AI: AI Photo & Video Gen,android,5,2026-12-16
-250,AI Home Design - Decor,android,-1,2026-12-16
-251,Rythmix: AI Music & Song Maker,ios+android,-7,2026-12-16
-252,AI Video Generator - Vimo AI,ios+android,4,2026-12-16
-253,Animator - AI photo dance,android,0,2026-12-16
-254,Logo Maker - AI Art Design,android,-7,2026-12-16
-255,Chatbot AI - Chat & Ask AI,android,23,2026-12-16
-256,Renew - Old Photo Restoration,android,-1,2026-12-16
-257,AI Video Generator : SelfyzAI+,android,-6,2026-12-16
-258,AI Video&AI Kiss&AI Hug-VidyAI,android,-8,2026-12-16
-259,Rosytalk: AI Character Chat,android,9,2026-12-16
-260,Claude Duet by Anthropic,ios+android,5,2026-12-16
-261,AI Remodel - Interior Design,android,6,2026-12-16
-262,Umagic: AI Video Generator,android,18,2026-12-16
-263,MusicLab：AI Song & Music Video,ios+android,0,2026-12-16
-264,Cuddmi: AI Companion Chat,ios,-6,2026-12-16
-265,Model Face AI,android,6,2026-12-16
-266,SoundType AI - Voice To Text,android,-5,2026-12-16
-267,AI Song: AI Music Generator,ios,-5,2026-12-16
-268,Quillbot: AI Writing Assistant,ios+android,-9,2026-12-16
-269,RoomGPT AI - Interior Design,android,0,2026-12-16
-270,ReShoot: AI Face Photo Editor,ios,-6,2026-12-16
-271,GenV - AI Video Generator,android,8,2026-12-16
-272,Days AI - AI Art & OC Creator,ios+android,-12,2026-12-16
-273,Muvio - AI Music Video Maker,ios+android,2,2026-12-16
-274,Archo – AI Interior Design,android,-1,2026-12-16
-275,AI Song & Lyric Generator,android,-3,2026-12-16
-276,AI Photo - Image Generator,android,7,2026-12-16
-277,Dreamina AI: Image&Video Maker,ios+android,-1,2026-12-16
-278,Gemoji: Emoji Maker - AI Emoji,ios,-4,2026-12-16
-279,AI Translator: Voice & Screen,android,-2,2026-12-16
-280,Remodel AI - Home Design,ios+android,-14,2026-12-16
-281,Retake AI: Face & Photo Editor,android,12,2026-12-16
-282,Mitu AI: Prank Video Generator,android,8,2026-12-16
-283,DaVinci - Image Generator AI,ios+android,-1,2026-12-16
-284,iLands: Raise Your Sole AI,android,-3,2026-12-16
-285,Moescape: AI Character Chat,android,12,2026-12-16
-286,Hug My Younger Self AI,android,0,2026-12-16
-287,AI Decor - AI Home Design,ios,0,2026-12-16
-288,Genius Art: Image AI Generator,android,-4,2026-12-16
-289,AI Emoji: Swipemoji,ios,0,2026-12-16
-290,Hazechat- AI Chat & Friends,android,11,2026-12-16
-291,AI Translate - All language,android,9,2026-12-16
-292,Home Guru- AI Interior Design,android,4,2026-12-16
-293,Meshy AI: 3D Print Model Maker,ios+android,-2,2026-12-16
-294,SpeakApp AI: Sprache zu Text,ios,1,2026-12-16
-295,Arvin® - AI Logo Maker,ios+android,3,2026-12-16
-296,MistyPix: AI Image Generator,android,-2,2026-12-16
-297,Lynix: AI Photo & Video Maker,android,-9,2026-12-16
-298,AI Song Music Generator: Muzio,ios,4,2026-12-16
-299,AI Chatbot: Pixi,ios,new,2026-12-16
-300,Magnific: AI Image Generator,ios+android,-8,2026-12-16
-301,AI Hair Style Studio: Try On,android,2,2026-12-16
-302,OpusClip - AI Video Clipping,android,2,2026-12-16
-303,Zeemo: AI Video&Auto Captions,android,11,2026-12-16
-304,AI Photo Enhancer - PixLift,android,3,2026-12-16
-305,似顔絵アプリ、写真イラスト化 、動画生成ai :Picora,ios,new,2026-12-16
-306,AI Photo Enhancer and Remover,android,2,2026-12-16
-307,Photora - AI Family Maker,android,3,2026-12-16
-308,Deco - AI Home Design,ios+android,4,2026-12-16
-309,Pose: Photo AI Video Generator,android,6,2026-12-16
-310,Dressly: AI Outfit Maker,android,-1,2026-12-16
-311,Quiz AI: AI Homework Helper,ios+android,8,2026-12-16
-312,"Future Baby Generator, AI Baby",android,18,2026-12-16
-313,OneSearch: DeepSearch Finder,android,-8,2026-12-16
-314,Plug AI: Texting Assistant,ios,-15,2026-12-16
-315,My Translator - AI Translate,ios,-4,2026-12-16
-316,VocalMe: AI Music Generator,ios,0,2026-12-16
-317,KP AI Music & Song Maker,android,0,2026-12-16
-318,Genera: AI Video Generator,android,5,2026-12-16
-319,Maison AI: Home Design,ios,-6,2026-12-16
-320,AI Photo Enhancer: Gen Art,android,-14,2026-12-16
-321,AI Mirror: AI Photo & Video,android,-3,2026-12-16
-322,Poppy:AI Roleplay Chat,android,-1,2026-12-16
-323,Pavo - AI Image & Video Maker,ios+android,3,2026-12-16
-324,Chatbot AI Assistant ChatPrime,ios,3,2026-12-16
-325,Pippa - AI Roleplay & Chat,android,6,2026-12-16
-326,Voxy : Your AI Friend,android,6,2026-12-16
-327,Home Style AI: Interior Design,ios,2,2026-12-16
-328,Prompt Gallery - AI Prompts,android,-3,2026-12-16
-329,Lingox: AI Language Tutor,android,-5,2026-12-16
-330,Face Swap Video - Faceswapp AI,android,4,2026-12-16
-331,ReelFig: AI Video Generator,android,19,2026-12-16
-332,Her.AI - Funny Chat Friend,android,104,2026-12-16
-333,Anijam：AI動画メーカー,ios,2,2026-12-16
-334,Vividix: AI Video & Photo,android,3,2026-12-16
-335,Spellai - AI Art Maker,ios+android,-15,2026-12-16
-336,SeaArt AI: Photo & Video Maker,android,9,2026-12-16
-337,PhotoApp - AI Photo Enhancer,android,27,2026-12-16
-338,Emberly: AI Photo Generator,android,-16,2026-12-16
-339,KissMe Ai Kiss Video Generator,android,9,2026-12-16
-340,AniFlow - AI Anime Video Maker,ios+android,1,2026-12-16
-341,AI Movie Maker - Filmit,ios,-8,2026-12-16
-342,MoboDrama - AI Comic Dramas,ios+android,7,2026-12-16
-343,Rymo: AI Music Video Maker,android,23,2026-12-16
-344,AI Photo - AI Video Generator,android,-2,2026-12-16
-345,CoeFont Interpreter,android,245,2026-12-16
-346,AI Art Magic - Photo Creator,android,-10,2026-12-16
-347,Rendio - AI Romance Studio,android,0,2026-12-16
-348,MyTunes : AI Music Generator,ios,-10,2026-12-16
-349,Studley: AI Study Tutor,ios,-5,2026-12-16
-350,SnapHome: AI Interior Design,android,1,2026-12-16
-351,AIBoy - Virtual AI Boyfriend,android,8,2026-12-16
-352,Shortoo - AI Dramas & Comics,android,8,2026-12-16
-353,AI Music: Song & Voice Maker,ios,-25,2026-12-16
-354,AI Voice to Text - Superflow,ios,-8,2026-12-16
-355,Beautix - AI Hair Changer,android,-3,2026-12-16
-356,Framly - AI Photo Video Maker,android,26,2026-12-16
-357,Casanova AI: Rizz Assistant,android,0,2026-12-16
-358,Studyflash: KI-Lernapp,ios,-15,2026-12-16
-359,Okudu AI - Create stories,ios+android,-6,2026-12-16
-360,Heidi — AI Care Partner,ios,1,2026-12-16
-361,Vyrid - AI Photo Maker,android,4,2026-12-16
-362,ReStyle - Penteado IA Virtual,ios,1,2026-12-16
-363,AI Photo Studio: Art Magic,android,-1,2026-12-16
-364,"FotoPro: AI Art, Image & Video",android,-8,2026-12-16
-365,Fulltrack AI,android,207,2026-12-16
-366,AI Face Styles: Photo Editor,android,4,2026-12-16
-367,Tyvix - AI Song Generator,android,7,2026-12-16
-368,Landscape Design - AI Garden,android,4,2026-12-16
-369,Videoleap: AI Video Editor,android,-30,2026-12-16
-370,MagicLook AI,ios,10,2026-12-16
-371,ALLCRIC-AI Cricket Predictions,ios+android,-31,2026-12-16
-372,Granola - AI Meeting Notes,ios,-3,2026-12-16
-373,SchoolMouv - AI Tutor & Quiz,android,5,2026-12-16
-374,Artisol - AI Video Generator,android,-6,2026-12-16
-375,Piclux: AI Photo Studio,android,10,2026-12-16
-376,Flixart - AI Photo Generator,android,1,2026-12-16
-377,Ai Image To Video Generator,android,-1,2026-12-16
-378,AI Tattoo Design: ArtReel,android,-24,2026-12-16
-379,MV AI Song Music Video Maker,android,0,2026-12-16
-380,Playground: AI Design & Editor,ios,117,2026-12-16
-381,Nuvori: AI Video Generator,android,2,2026-12-16
-382,Melting – AI Romance Chat,android,14,2026-12-16
-383,Vozo AI Video Translator & Dub,ios+android,20,2026-12-16
-384,Cartoon AI Photo Art Creator,android,9,2026-12-16
-385,Lumpix - AI Photo Generator,android,9,2026-12-16
-386,Honeydew: Recipes & Meal Plans,ios,-11,2026-12-16
-387,Genix Art: AI Art Generator,android,0,2026-12-16
-388,CoeFont通訳 - 音声翻訳・AI同時通訳アプリ,ios,-15,2026-12-16
-389,Outfityz: AI Outfit Swap,android,-1,2026-12-16
-390,Landscape Design - AI Garden,ios+android,0,2026-12-16
-391,Try Hairstyles-AI Change Color,android,6,2026-12-16
-392,MagicLight:AI Long Video Maker,android,-1,2026-12-16
-393,Pixlure - AI Art Effects,ios,-9,2026-12-16
-394,niji・journey - AI Anime Art,ios+android,1,2026-12-16
-395,Friends – Raise AI Companions,android,15,2026-12-16
-396,Woola - AI Photo Enhancer,android,-7,2026-12-16
-397,Roop AI,android,11,2026-12-16
-398,Higgsfield: AI Video Maker・,ios,0,2026-12-16
-399,DreamShot - AI Image & Video,android,5,2026-12-16
-400,Toki,android,1,2026-12-16
-401,Rosie-Fancy AI Chatbot,android,8,2026-12-16
-402,AI Music Video Generator・Shoom,ios,-31,2026-12-16
-403,WhatsPGT AI Turbo Chat,android,-1,2026-12-16
-404,Eliott | Tuteur IA & Révisions,ios,new,2026-12-16
-405,Ask Me Anything - AI Chatbot,android,18,2026-12-16
-406,Minds - Authentic Intelligence,ios,-1,2026-12-16
-407,Vexa: AI Video & Photo Maker,android,-15,2026-12-16
-408,Zurna: AI Song & Music Maker,android,-41,2026-12-16
-409,Wave AI Note Taker & Recorder,android,10,2026-12-16
-410,CozyAI - AI Home Design,ios,-4,2026-12-16
-411,Socratic AI - Homework Helper,ios,7,2026-12-16
-412,AI英会話 無限にトークできる-エンドレス,ios,-1,2026-12-16
-413,Penny Stocks AI Screener Bot,android,3,2026-12-16
-414,AI Song Generator - Zona,ios,-1,2026-12-16
-415,Nomi: AI Companion with a Soul,ios+android,-57,2026-12-16
-416,Lumo by Proton,android,5,2026-12-16
-417,Character AI Photo Generator,android,11,2026-12-16
-418,AI Image to 3D Model Maker,android,9,2026-12-16
-419,RemakeFace Ai: Face Swap AI,ios,new,2026-12-16
-420,CoinScope: AI Identifier,android,-5,2026-12-16
-421,Hairify - AI Hairstyle Try On,ios,-4,2026-12-16
-422,RotoBot - AI Sports Insights,ios,-22,2026-12-16
-423,Decor AI: AI Interior Design,ios+android,17,2026-12-16
-424,"NestAI: AI Home, Room Planner",android,-4,2026-12-16
-425,Shoom・AI Music Video Generator,android,-39,2026-12-16
-426,Cotomo（コトモ：AIチャット・おしゃべりAI）,ios,-45,2026-12-16
-427,TiKie: AI Fantasy & Roleplay,android,2,2026-12-16
-428,AI Marvels - AI Photo & Video,android,30,2026-12-16
-429,"AIイラスト,画像生成,消しゴムマジック - Pictor",ios,-5,2026-12-16
-430,LoveMode: Pretty AI Girlfriend,android,-4,2026-12-16
-431,SynClub:AI Chat & Make Friends,android,22,2026-12-16
-432,Song AI: AI Song Generator,ios,-10,2026-12-16
-433,VidFox: AI Photo Video Maker,android,-3,2026-12-16
-434,PixGen: AI Photo Editor,android,-9,2026-12-16
-435,"dotdotdot: AI Romance, Stories",android,112,2026-12-16
-436,FreeMilk: Unlimited AI Coding,ios,-3,2026-12-16
-437,AI Song & Music Maker-Musicful,android,12,2026-12-16
-438,One More Shot - AI Music Video,ios,94,2026-12-16
-439,TransGull - AI Live Translator,android,2,2026-12-16
-440,Ruby-AI Mate Now,android,-5,2026-12-16
-441,OnStage: AI Product Video & Ad,ios,-10,2026-12-16
-442,Flashloop: AI Video Generator,ios+android,3,2026-12-16
-443,"AI Art Generator: Photo, Anime",ios,new,2026-12-16
-444,Bella-Anime AI Friend,android,-1,2026-12-16
-445,Cute AI - Immersive Chat,android,22,2026-12-16
-446,Creati: Gen AI Content Creator,ios,-39,2026-12-16
-447,Dream Girl : Chat AI,android,-5,2026-12-16
-448,Midas: AI Car Modification,android,-1,2026-12-16
-449,"Persona AI: Chat, Story, Play",android,24,2026-12-16
-450,AI Home Decor-Interior Design,ios,-11,2026-12-16
-451,Sprachmemos & Transkription,ios,-1,2026-12-16
-452,Artspire: AI Video Generator,android,-4,2026-12-16
-453,AI Background Remover - Eraser,ios,-16,2026-12-16
-454,Comu: KI-Sprachrekorder,ios,-10,2026-12-16
-455,EpNova-AI Dramas Video Maker,android,4,2026-12-16
-456,"AI Chat, Live Your Story: Niru",android,9,2026-12-16
-457,Room Design AI: Home Decor,android,-3,2026-12-16
-458,Mods: AI Car Designer & Tuning,ios,-7,2026-12-16
-459,Replika: My AI Friend,ios+android,7,2026-12-16
-460,Remove Objects:AI Photo Editor,ios,2,2026-12-16
-461,AI ChatBot Assistant - Cuda AI,android,15,2026-12-16
-462,Heartwink AI,android,47,2026-12-16
-463,Jam AI - AI Songs & Music,ios,-2,2026-12-16
-464,Keily-AI Soulmate Chat,android,-18,2026-12-16
-465,カロミー：ダイエット・AIカロリー計算＆食事記録・体重管理,ios,-10,2026-12-16
-466,Sweet AI - Chat Dreams,android,-14,2026-12-16
-467,Offload AI,ios,-3,2026-12-16
-468,Brainly: AI Homework Helper,android,7,2026-12-16
-469,Hangjam: AI Chat and Roleplay,android,37,2026-12-16
-470,GummiVio: AI Video Generator,android,-2,2026-12-16
-471,Roomly - AI Interior Design,ios,-8,2026-12-16
-472,Age Changer - Future Face AI,android,-2,2026-12-16
-473,SongAI - AI Music Generator,android,13,2026-12-16
-474,Botify AI: Chatbot & Companion,android,11,2026-12-16
-475,Melia-Soulmate AI Friend,android,26,2026-12-16
-476,Anime Filter - Photo to Anime,android,5,2026-12-16
-477,AI Catch: AI Video Generator,ios,16,2026-12-16
-478,Lumera AI: Food Video Maker,ios,-7,2026-12-16
-479,AIアシスタントくん - 宿題・悩み相談もOKな日本語AI,ios,-22,2026-12-16
-480,"AI Logo Maker, AI Design: Hexa",ios+android,-8,2026-12-16
-481,Coloryz: AI Photo Editor,android,3,2026-12-16
-482,Narrator's Voice - TTS,android,8,2026-12-16
-483,Nano Banana AI: Pro Banana Ai,android,25,2026-12-16
-484,Jolie-AI Chat Story,android,-15,2026-12-16
-485,AI Home Design - Ruma,ios,-2,2026-12-16
-486,VifunAI : AI Video Generator,android,-30,2026-12-16
-487,Stem Split - AI Vocal Remover,ios,-8,2026-12-16
-488,Translate your Voice - Talk AI,ios,7,2026-12-16
-489,Spaace It: AI Interior Design,android,32,2026-12-16
-490,CraftNote - AI Note Taker,ios,-135,2026-12-16
-491,Logo Maker - AI Art Design,ios,-4,2026-12-16
-492,Lumina - Your AI Confidant,android,2,2026-12-16
-493,AI Photo Generator－Enhance Pic,android,19,2026-12-16
-494,Bloomi: AI Friend with a Life,android,41,2026-12-16
-495,InFlux - AI Video Generator,android,31,2026-12-16
-496,Code AI - Chatbot IA português,ios,-5,2026-12-16
-497,DeepLove AI：Dream AI Love Chat,android,33,2026-12-16
-498,画像生成AI AIイラスト AIアート - TryArt,ios,-60,2026-12-16
-499,Vocal Remover & Stem Splitter,android,-1,2026-12-16
-500,WOMBO Dream - AI Art Generator,android,10,2026-12-16
-501,DeepZik | AI music generator,android,3,2026-12-16
-502,Fravix - AI Photo Generator,android,12,2026-12-16
-503,IF Drama Chat: AI Video,ios,-1,2026-12-16
-504,Cue: AI Note Taker & Recorder,ios,3,2026-12-16
-505,Chat Me : Talk to Her AI,android,90,2026-12-16
-506,TipsPro AI: Match Prediction,android,-17,2026-12-16
-507,GolfFix AI Golf Swing Analyzer,ios+android,-7,2026-12-16
-508,Faceplay: AI Video Photo Maker,android,10,2026-12-16
-509,"KAI: Comic Maker Manga, Manhwa",ios,209,2026-12-16
-510,Cry Analyzer AI Baby Tracker,android,-5,2026-12-16
-511,AI Car Modifications - CarMod,android,new,2026-12-16
-512,AI Photos & Video Maker App,android,33,2026-12-16
-513,Gênio IA: Gravador de aulas,ios,-39,2026-12-16
-514,Decor AI: Room & Home Design,ios,-36,2026-12-16
-515,Anime AI - Photo Creator,android,-23,2026-12-16
-516,Luvlinx - AIキャラチャットで彼氏や恋人と会話,ios,-20,2026-12-16
-517,AI音楽生成器 & AI作曲 - Sonus,ios,2,2026-12-16
-518,"House AI: AI Room Design, Home",ios,-7,2026-12-16
-519,Suka:AI Character&AI Story,android,-20,2026-12-16
-520,RevReel: AI Car Edits,ios,3,2026-12-16
-521,Remodel AI - Home Design,android,-18,2026-12-16
-522,ARTA: AI Art & Photo Generator,android,-34,2026-12-16
-523,Vikk - AI Lawyer & Legal Help,android,1,2026-12-16
-524,SelfyzAI: AI Video Generator,android,12,2026-12-16
-525,AI Car Mods: Modify & Designer,ios,8,2026-12-16
-526,Mozart AI: AI Music Studio,ios,3,2026-12-16
-527,ラビダビ - AIキャラとロールプレイチャット,ios,-14,2026-12-16
-528,Hype AI - AI Photo & Video,android,-1,2026-12-16
-529,Momo: AI Photo & Video Maker,android,8,2026-12-16
-530,RoomGPT ™ - AI Interior Design,ios,10,2026-12-16
-531,Patrix: Create AI Art Photos,android,0,2026-12-16
-532,Face Dance: AI Photo Animator,android,7,2026-12-16
-533,starryai - AI Art Generator,android,10,2026-12-16
-534,Trend AI - Happy Chat Anytime,android,-54,2026-12-16
-535,Manga AI - AI Comic Generator,android,-20,2026-12-16
-536,Easy Prompt - Ai Video Prompt,android,-16,2026-12-16
-537,Ora AI: Générateur d’images IA,ios,9,2026-12-16
-538,Music AI: MV Video Generator,android,12,2026-12-16
-539,Tattooist: AI Tattoo Generator,ios+android,20,2026-12-16
-540,AI Logo Generator Logo Maker,android,-106,2026-12-16
-541,AiFans: AI That Feels Real,ios,-13,2026-12-16
-542,Arch - AI Home Design,ios+android,-26,2026-12-16
-543,AIApply: AI Job Search & Apply,ios,-9,2026-12-16
-544,Wonder - AI Art Generator,android,7,2026-12-16
-545,PPT AI: Presentation Maker App,ios,65,2026-12-16
-546,Ideogram AI - Image Generator,ios,new,2026-12-16
-547,ReelMe: AI Photo & Video,ios,-6,2026-12-16
-548,AI Generator - Photo Revive,ios,-10,2026-12-16
-549,Afterglow: AI Video Maker,android,20,2026-12-16
-550,Treblo - AI Music,ios,-2,2026-12-16
-551,Mureka: AI Radio & Music Maker,ios+android,-34,2026-12-16
-552,Solmi: AI Music Video Maker,android,3,2026-12-16
-553,HairHunt: AI Hairstyle Try-On,android,8,2026-12-16
-554,Pixelup - AI Photo Enhancer,android,-32,2026-12-16
-555,AI Photo Generator - AURA AI,android,-78,2026-12-16
-556,Designest: AI Home Design,android,-31,2026-12-16
-557,Miu Ai: Photo Video Generator,ios,-4,2026-12-16
-558,Susan - AI Anime Chat,android,21,2026-12-16
-559,SingUp: AI Music Generator,android,8,2026-12-16
-560,Garden AI - Landscape Design,android,5,2026-12-16
-561,AI Music: Cover & Song Maker,android,-7,2026-12-16
-562,Sienna-Find Your AI Soulmate,android,4,2026-12-16
-563,Face Swap - Photo Editor AI,android,1,2026-12-16
-564,Kickresume: AI Resume Builder,ios,-150,2026-12-16
-565,Daleel AI : Coran & Hadith,ios,-3,2026-12-16
-566,Tattoo Style AI - Criador,ios,-3,2026-12-16
-567,LUNA | 月に住む英会話パートナー,ios,-15,2026-12-16
-568,Home Interior Decor: AI Design,ios+android,18,2026-12-16
-569,rackline.ai - AI Deer Scoring,ios+android,-12,2026-12-16
-570,Stipop: AI Chat·Virtual Dating,android,-26,2026-12-16
-571,Songria — AI Song Generator,ios+android,-11,2026-12-16
-572,Character.Me: AI Chat & Story,android,2,2026-12-16
-573,Kayo AI: Character Roleplay,android,2,2026-12-16
-574,AI for Kids・Askie,android,2,2026-12-16
-575,Trade AI: Chart AI Analysis,ios,-2,2026-12-16
-576,VibeMe AI: Playable Studio,android,-18,2026-12-16
-577,Mojify: AI Emoji Maker,android,-28,2026-12-16
-578,PixelChat - AI Character Chat,android,-10,2026-12-16
-579,メローズ AI彼女・AI彼氏とAIキャラチャット・画像生成,ios,3,2026-12-16
-580,AI Video Generator-HiCut,android,8,2026-12-16
-581,AI Video Generator - Vidmor,ios,0,2026-12-16
-582,AI Home Design - Interium,ios,-5,2026-12-16
-583,Remodel AI - Home Room Design,ios,0,2026-12-16
-584,PerfectSkin - AI Skin Coach,ios,-13,2026-12-16
-585,Wann-AI Video&Image Generator,android,-7,2026-12-16
-586,Sparkle - Anime GF AI,android,-30,2026-12-16
-587,AI Avatar Creator & Cartoonify,android,20,2026-12-16
-588,MindLove-AI Story Joy,android,new,2026-12-16
-589,Movify: AI Video Generator,android,8,2026-12-16
-590,People Finder AI Deep Search,android,21,2026-12-16
-591,Friday: AI E-mail Assistant,android,2,2026-12-16
-592,Lura AI: AI Photo Generator,android,14,2026-12-16
-593,MediSearch AI,ios,8,2026-12-16
-594,AI Outfit: Try On Clothes,android,36,2026-12-16
-595,Fantasy AI: RP & Companions,android,64,2026-12-16
-596,Songdio - AI音楽生成・作曲・カバー・AI MV,ios,0,2026-12-16
-597,Homely AI - Interior Design,ios,-6,2026-12-16
-598,HomeMagic: AI Interior Design,android,16,2026-12-16
-599,HairLook: AI Hairstyle Try On,android,0,2026-12-16
-600,Caveduck - AI Character Chat,android,34,2026-12-16
-601,Rithmm: AI Sports Predictions,ios+android,3,2026-12-16
-602,Ailo: IA de delivery do iFood,ios,0,2026-12-16
-603,Dolly - Your AI Doll Girl Chat,android,43,2026-12-16
-604,VocalMe Music: AI Cover Songs,android,19,2026-12-16
-605,Toonly: AI Story & Comic Maker,android,42,2026-12-16
-606,ManPick: My Perfect AI,android,-19,2026-12-16
-607,FaceMagic: AI Videos & Photos,android,-37,2026-12-16
-608,DALL E 3 AI Art Generator,ios,new,2026-12-16
-609,AI Video Generator - Vixel,ios,new,2026-12-16
-610,Honey & Roleplay AI Chatbot,android,-18,2026-12-16
-611,Guru AI | Solve any Exercise,android,2,2026-12-16
-612,Chatlulu: AI Video & Photo,android,-27,2026-12-16
-613,AI Video Generator - LUHM,ios,4,2026-12-16
-614,Interview Pilot: AI Copilot,ios,-6,2026-12-16
-615,Cost AI: Construction Estimate,android,-10,2026-12-16
-616,Nano Home: AI Interior Design,android,5,2026-12-16
-617,Recraft: AI Images and Videos,ios,5,2026-12-16
-618,ThriftLens: AI Thrift Profit,ios,44,2026-12-16
-619,Avenlo – AI Character Chat,android,-3,2026-12-16
-620,Orvani: AI Video Generator,android,-31,2026-12-16
-621,AI Music Generator PRO X,ios,-3,2026-12-16
-622,Couple AI - AI Photo Generator,android,10,2026-12-16
-623,AI Hair Try On & Color Changer,android,-4,2026-12-16
-624,Dawn AI - Avatar generator,ios,new,2026-12-16
-625,ViralPet: AI Pet Video Maker,android,17,2026-12-16
-626,AI Video&AI Photo Maker-VidNex,android,29,2026-12-16
-627,AI Canvas - Gerador de arte,ios,-7,2026-12-16
-628,Renovate AI - Home Remodel App,ios+android,9,2026-12-16
-629,Sticky - AI Game Maker,ios,50,2026-12-16
-630,MadeYu 寐慾 - AI画像 & 動画生成,ios,13,2026-12-16
-631,Rallies: AI Financial Copilot,ios,0,2026-12-16
-632,Tune AI Music & Song Maker,ios,-3,2026-12-16
-633,AI Real-time Translator,ios,new,2026-12-16
-634,Flux AI: Video Photo Generator,ios,7,2026-12-16
-635,EveryGen: AI In One Generator,ios,73,2026-12-16
-636,TattooInk: AI Tattoo Generator,android,-3,2026-12-16
-637,PropGPT: AI Props Analysis,android,11,2026-12-16
-638,Felo 瞬訳 - AI翻訳アプリ,ios,1,2026-12-16
-639,Barebone - AI Stock Research,ios,-3,2026-12-16
-640,Drawly: AI Art & Photo Editor,android,new,2026-12-16
-641,Voice Changer AI Funny Effects,android,-16,2026-12-16
-642,AI Image Generator & Editor !,ios,-18,2026-12-16
-643,Langzy: AI Language Tutor,android,7,2026-12-16
-644,GG Predict Palpites Futebol IA,ios,-16,2026-12-16
-645,MyEdit: AI Image Generator,android,25,2026-12-16
-646,スタンプAI - ペットや子どもの写真1枚からスタンプ作成,ios,-48,2026-12-16
-647,Video Eraser AI Object Remover,ios,-3,2026-12-16
-648,AI Maker: Photo Video Creator,ios,9,2026-12-16
-649,LINNÉ LENS - かざすAI図鑑,ios,-4,2026-12-16
-650,Solo - AI Marketing Team,ios,10,2026-12-16
-651,JoyClip AI,android,-16,2026-12-16
-652,AI Photo Music Video Maker,android,6,2026-12-16
-653,VividHub: AI Video Generator,android,3,2026-12-16
-654,Future Baby Generator - GenArt,android,7,2026-12-16
-655,Minutes: AI Meeting Note Taker,ios,9,2026-12-16
-656,Remeshy: Impressão 3D IA,ios,-2,2026-12-16
-657,Solmi: KI Musikvideo Maker,ios,6,2026-12-16
-658,AI Video Generator - Pixaflow,android,-20,2026-12-16
-659,Plaitoon: AI Character Chat,ios,-10,2026-12-16
-660,Poster maker AI : Banner Maker,android,-48,2026-12-16
-661,AI illustration plus,android,10,2026-12-16
-662,Man Ai Hairstyle Photo Editor,android,7,2026-12-16
-663,IA Videos: AI Video Generator,ios,12,2026-12-16
-664,MECH AI Mechanic: Car Repair,android,23,2026-12-16
-665,AI Voice Changer: TTS,android,1,2026-12-16
-666,Rebrand - AI Logo Maker,ios,8,2026-12-16
-667,Moment AI: Easy AI Video Maker,android,19,2026-12-16
-668,Chartnote: AI Medical Scribe,ios,8,2026-12-16
-669,AI Room Planner: Home Design,android,22,2026-12-16
-670,Dr.Oracle AI Medical Assistant,ios+android,97,2026-12-16
-671,Bestie AI（ベスティー）: 話して、癒やして、愛して,ios,-20,2026-12-16
-672,MENS AI - 男性向けマッチングアプリ写真加工,ios,new,2026-12-16
-673,「AutoMemoアプリ」自動で文字起こしができる,ios,-8,2026-12-16
-674,Rosebud: AI Journal & Diary,android,-21,2026-12-16
-675,AIマインドクリップ,ios,new,2026-12-16
-676,DSeek - Your AI Assistant,ios+android,-24,2026-12-16
-677,Fieldy - AI note taker,android,4,2026-12-16
-678,AI動画・音楽: DoReMi,ios,4,2026-12-16
-679,Plant Identifier - AI Plants,android,6,2026-12-16
-680,Med GPT: Assistant médical IA,ios,3,2026-12-16
-681,"Sogni: AI Image, Video & Music",ios,-4,2026-12-16
-682,AI Car Designer & Mods: Revvd,ios,-2,2026-12-16
-683,Guma-AI Photo Video Editor,ios,-5,2026-12-16
-684,Gerador de Imagem IA Farba,ios,9,2026-12-16
-685,Cut.Pro: Cortes e Vídeo com IA,ios,-12,2026-12-16
-686,Veeo: Fast AI Video,android,-60,2026-12-16
-687,Ayana AI: Feel Every Chat,android,17,2026-12-16
-688,Modyfy: AI Car Designer,ios,new,2026-12-16
-689,AI Clothes Changer - Adiz Ai,android,49,2026-12-16
-690,一撃くん - ボートレース穴予想特化AI by マクール,ios,10,2026-12-16
-691,Apparel AI : Outfit Generator,ios,4,2026-12-16
-692,VidEffect-AI Effects Maker,android,14,2026-12-16
-693,SeaArt AI アート作成,ios,3,2026-12-16
-694,Tattoo Generator: AI Tattoo,android,3,2026-12-16
-695,AI Image Generator,android,-11,2026-12-16
-696,Pika - AI Video,ios,-24,2026-12-16
-697,Mody : AI Car Modifications,ios,5,2026-12-16
-698,Mobile IDE for Antigravity AI,ios,-4,2026-12-16
-699,Beatz: KI Lied Music Generator,ios,4,2026-12-16
-700,Pixvi: AI Video & Image,android,15,2026-12-16
-701,Sora Style AI Video: SorAI,android,new,2026-12-16
-702,Lens AI: Identify Anything,ios,3,2026-12-16
-703,1min AI,ios,6,2026-12-16
-704,AI Home & Room Design: DecoAI,android,-3,2026-12-16
-705,GGNote - AI耳コピ ギター・ベースTAB譜,ios,-7,2026-12-16
-706,AI Home Design - Renovo,android,1,2026-12-16
-707,SUPPART: AI Image Creator,ios+android,-8,2026-12-16
-708,VIXO: AI Video Generator,ios,2,2026-12-16
-709,SeeGen AI: Seedance 2.0 & 2.5,android,24,2026-12-16
-710,Tunee : Musique et Clips IA,ios,1,2026-12-16
-711,Smoothspeak: AI Dating Coach,android,-43,2026-12-16
-712,ReelMe AI: Art Video Generator,android,19,2026-12-16
-713,Home Interior - AI Designer,android,-1,2026-12-16
-714,PetLive：Pet's New Exp By AI,android,16,2026-12-16
-715,Tattoo AI Design Generator－Ink,ios,4,2026-12-16
-716,Homely: AI Home Decor,android,0,2026-12-16
-717,Nose Job Simulator AI: Nosefix,android,7,2026-12-16
-718,Dreamerland - AI Art & Video,ios,14,2026-12-16
-719,AI Hair Color Changer & Try On,android,6,2026-12-16
-720,mimel :AIチャットで推しとの恋愛・夢小説を現実に,ios,-6,2026-12-16
-721,Riff: AI Outfit Editor,android,-4,2026-12-16
-722,AI Meeting Note Taker - Jamie,ios,new,2026-12-16
-723,AI Tattoo：Tattoo Design Maker,ios,11,2026-12-16
-724,Ripple: AI Fishing Assistant,android,2,2026-12-16
-725,動画生成AI - TryVideo,ios,-12,2026-12-16
-726,Commure - AI Medical Scribe,ios,-5,2026-12-16
-727,Nano Banana AI - N.AI,android,2,2026-12-16
-728,AI Baby Photoshoot,android,-1,2026-12-16
-729,AI画像生成アプリ&AI動画生成&AI写真-PixDream,ios,7,2026-12-16
-730,Glora AI: Photo & Video Editor,android,11,2026-12-16
-731,AI Listing Assistant,ios,-8,2026-12-16
-732,PixClip: AI Video&Image Maker,android,-10,2026-12-16
-733,PolyBuzz's AI Roleplay Hints,android,23,2026-12-16
-734,AI Video Generator: Video AI,ios,9,2026-12-16
-735,DealUp AI: Achats d’occasion,ios,11,2026-12-16
-736,Koi AI - AI Video Generator,android,-8,2026-12-16
-737,AI Interior Design: Home Plan,android,-2,2026-12-16
-738,AI Home Design: Room Remodel,ios,10,2026-12-16
-739,Sogni Create AI Generator,android,-2,2026-12-16
-740,VibeKit - AI App Builder,ios,10,2026-12-16
-741,Clara - AI Receptionist,android,6,2026-12-16
-742,Artimind - AI Video Generator,ios,-3,2026-12-16
-743,ECG Buddy | ECG Analysis AI,android,2,2026-12-16
-744,AI Hairstyle & Hair Cut Editor,android,7,2026-12-16
-745,Vidfig: AI Video Maker,android,23,2026-12-16
-746,Beautify: AI Hairstyle Try On,android,7,2026-12-16
-747,FlyAds - AI Video Ads Maker,ios,-3,2026-12-16
-748,Danelfin: AI Stock Analysis,ios,10,2026-12-16
-749,Meki-推しと話せるAIチャット,ios,11,2026-12-16
-750,AI Fiesta,ios,-147,2026-12-16
-751,競馬予想AI - UMADAN,ios,12,2026-12-16
-752,FaceAlly: AI Baby & Age Editor,ios,12,2026-12-16
-753,DoloPlanet– AI Romance Game,android,2,2026-12-16
-754,Music AI - MV Video Generator,ios,8,2026-12-16
-755,Wapply : Emploi & CV par IA,ios,11,2026-12-16
-756,Renoza - AI Interior Design,android,3,2026-12-16
-757,Nomi: AI Friend to Talk To,android,4,2026-12-16
-758,AI Art & Image Generator: Gala,ios,7,2026-12-16
-759,Nsketch: Viral-Video-Maker,ios,-7,2026-12-16
-760,FaceChecker: FaceScore・Ratings,android,19,2026-12-16
-761,"라씨매매비서-대한민국대표AI, 매매신호, 주식투자필수앱",android,-19,2026-12-16
-762,HomeGPT: AI Interior Design,android,11,2026-12-16
-763,Lovyn - AI You'll Love,ios,7,2026-12-16
-764,MoneyVoz - Música com IA,ios,5,2026-12-16
-765,Xpic Ai:Photo&Video Maker,android,6,2026-12-16
-766,GameForge AI: Code & Build,ios,8,2026-12-16
-767,Decor AI: Remodel Home Design,ios,-13,2026-12-16
-768,PixelHeart - AI Girlfriend,android,-28,2026-12-16
-769,３秒敬語 - ３秒AIチャット,ios,3,2026-12-16
-770,秘密のAI彼氏 - DoloPlanet,ios,8,2026-12-16
-771,Freed: AI Medical Scribe,ios,4,2026-12-16
-772,Dicte: Assistant IA réunions,ios+android,5,2026-12-16
-773,画像生成AI AIイラスト AIアート - TryArt,android,-24,2026-12-16
-774,画像生成AI,ios,-165,2026-12-16
-775,AI Home Design: Decor Interior,ios,5,2026-12-16
-776,Fambot: AI Family Assistant,android,5,2026-12-16
-777,Vibe Code: AI Code Generator,ios,5,2026-12-16
-778,Mobile IDE：AIアプリ作成＆コード生成,ios,5,2026-12-16
-779,"Base44 IDE, AI Code Assistant",ios,5,2026-12-16
-780,AI Receptionist — SkipCalls,android,5,2026-12-16
-781,OnSpace AI: Mobile App Builder,ios,5,2026-12-16
-782,AI App Builder - FlutterPilot,ios,-6,2026-12-16
-783,Live Voice Translator: Mavo AI,ios,new,2026-12-16
-784,PreLoved AI: Vinted Listings,ios,4,2026-12-16
-785,MedGPT,ios,4,2026-12-16
-786,VidEffect: AI Video Effects,ios,4,2026-12-16
-787,AI Clothes Try-On: DressTry,ios,4,2026-12-16
-788,Receitei: Receitas com IA,ios,6,2026-12-16
-789,Vibecode AI Website Builder,ios,4,2026-12-16
-790,Nano AI - for Ollama,ios,5,2026-12-16
-791,Solavie: Zimmer Einrichten KI,ios,-103,2026-12-16
-792,競艇AI予想 - ボートレース予想アプリ,ios,4,2026-12-16
-793,お宝鑑定 - 写真1枚で買取相場・値段をAI査定,ios,4,2026-12-16
-794,VidImg | AI Photo & Video,android,-37,2026-12-16
-795,List My Closet: Preloved Value,ios,3,2026-12-16
-796,Geeps: AI Chat BYOK,ios,new,2026-12-16
-797,Fitty: Virtuelle Anprobe KI,ios,2,2026-12-16
-798,"AI Content Detector, Humanizer",ios,2,2026-12-16
-799,Smart Chatbot & AI Assistant,ios,2,2026-12-16
-800,AI Website Builder,ios,new,2026-12-16
-801,AI App Builder: AppForceStudio,ios,1,2026-12-16
-802,Prompt It Your AI Prompt Vault,ios,2,2026-12-16
-803,SpecFit: Brillen-Anprobe KI,ios,2,2026-12-16
-804,LLMAPI: AI Chat & API,ios,2,2026-12-16
+1,ChatGPT,ios+android,0,2026-12-17
+2,Google Gemini,ios+android,0,2026-12-17
+3,Grok,ios+android,0,2026-12-17
+4,Claude by Anthropic,ios+android,0,2026-12-17
+5,Muse from Meta,ios+android,0,2026-12-17
+6,Microsoft Copilot,ios+android,2,2026-12-17
+7,Suno - AI Music & Songs Maker,ios+android,-1,2026-12-17
+8,Meta AI,ios+android,-1,2026-12-17
+9,Emochi: Chat With Character,android,0,2026-12-17
+10,Perplexity - Ask Anything,ios+android,0,2026-12-17
+11,VibeShort: AI Short Dramas,ios+android,0,2026-12-17
+12,Knowunity: AI Study & Homework,ios+android,1,2026-12-17
+13,Kling AI: AI Image&Video Maker,ios+android,1,2026-12-17
+14,Remini - AI Photo Enhancer,ios+android,-2,2026-12-17
+15,Seekee - AI Search & Assistant,android,0,2026-12-17
+16,Supernova AI: Spoken English,ios+android,0,2026-12-17
+17,ElevenLabs: AI Voice Generator,ios+android,0,2026-12-17
+18,Gemini Notebook,android,1,2026-12-17
+19,AI Chatbot - Nova,ios+android,-1,2026-12-17
+20,"Manus AI: Video, Slides & Apps",ios+android,0,2026-12-17
+21,zeta - AI Story Chat,ios+android,0,2026-12-17
+22,AI Music Video Maker - Mivi,android,2,2026-12-17
+23,Mivora AI-Video & Image Maker,android,-1,2026-12-17
+24,Hailuo AI: Image&Video Maker,android,2,2026-12-17
+25,Luzia: AI Assistant & Chat,ios+android,0,2026-12-17
+26,BabyGenie - AI Baby Generator,android,1,2026-12-17
+27,EMOCHI World: AI Story Chat,ios,52,2026-12-17
+28,Grok Bot,ios+android,0,2026-12-17
+29,Google Flow,ios+android,0,2026-12-17
+30,Facetune: Photo & Video Editor,ios,4,2026-12-17
+31,Dola: Smart AI Assistant,ios+android,1,2026-12-17
+32,Chatbot App - AI Assistant,ios+android,1,2026-12-17
+33,Moises: The Musician's AI App,android,-2,2026-12-17
+34,Gauth: AI Study Companion,ios+android,1,2026-12-17
+35,Equal AI - Call Assistant,ios+android,2,2026-12-17
+36,PixVerse: AI Video Generator,android,2,2026-12-17
+37,Refoto: AI Image & Video Maker,android,-1,2026-12-17
+38,Tipsy: Live Your Story,android,1,2026-12-17
+39,Chat AI: Ask Agent Anything,ios+android,1,2026-12-17
+40,Chai: Chat AI Platform,android,1,2026-12-17
+41,Praktika – AI Language Tutor,ios+android,1,2026-12-17
+42,MiraiMind - Create Your Own AI,android,1,2026-12-17
+43,ChatGO - AI Chat Assistant,android,2,2026-12-17
+44,Chatbot AI Assistant - Genie,ios+android,2,2026-12-17
+45,"Character AI: Chat, Talk, Text",ios+android,-1,2026-12-17
+46,Photoroom: AI Photo & Video,ios+android,1,2026-12-17
+47,Donna AI Song & Music Maker,ios+android,2,2026-12-17
+48,Astra AI: Study & Exam Prep,ios+android,3,2026-12-17
+49,DeepSeek - AI Assistant,ios+android,1,2026-12-17
+50,Color Pop: AI Coloring Book,ios,3,2026-12-17
+51,Filmigo: AI Video Maker,android,5,2026-12-17
+52,Enjoy - AI Town,android,0,2026-12-17
+53,Zuvia AI - Video Art Maker,android,2,2026-12-17
+54,Alice AI,android,0,2026-12-17
+55,Joko | Shopping IA & cashback,ios,2,2026-12-17
+56,Open Chat - AI bot app,android,2,2026-12-17
+57,Cantina: AI Video & Characters,ios,-34,2026-12-17
+58,AI Video Generator - Clips AI,android,2,2026-12-17
+59,Shots - AI Photo & Video Maker,android,0,2026-12-17
+60,AI Video - AI Video Generator,ios+android,1,2026-12-17
+61,Afizzy - AI Character Chat,ios+android,3,2026-12-17
+62,Speak English with Loora AI,ios+android,0,2026-12-17
+63,AI Home Design: Interior DecAI,android,0,2026-12-17
+64,Beatron - AI Music Maker,ios+android,3,2026-12-17
+65,Qwen - Alibaba AI Assistant,ios+android,0,2026-12-17
+66,ChatOn - AI Chat Bot Assistant,ios+android,2,2026-12-17
+67,Phant AI: AI Video&image Maker,android,-1,2026-12-17
+68,AI Song Maker: Soniva Music,ios+android,1,2026-12-17
+69,Swerve: AI Chat & Stories,ios,1,2026-12-17
+70,"AI Photo Video Maker, Enhancer",android,1,2026-12-17
+71,Speak: Language Learning,android,-41,2026-12-17
+72,Summary - AI Note Taker,ios+android,0,2026-12-17
+73,Translate AI - Live Translator,android,0,2026-12-17
+74,HeyGen: AI Video Generator,ios+android,0,2026-12-17
+75,AI Chatbot & Assistant - Jimmy,android,0,2026-12-17
+76,PhotoBoost - AI Photo Enhancer,android,0,2026-12-17
+77,Dulci: AI Interactive Story,android,1,2026-12-17
+78,Captions: AI Edits Your Video,ios,9,2026-12-17
+79,AI Video Generator: Collart AI,android,1,2026-12-17
+80,EcoGPT,ios+android,1,2026-12-17
+81,Stimuler AI: English Fluency,android,-4,2026-12-17
+82,Chatbot AI - Search Assistant,android,0,2026-12-17
+83,WHIF: Romance & BL AI Chat,ios+android,0,2026-12-17
+84,Pixelcut: AI Photo & Video,ios+android,0,2026-12-17
+85,Cal AI - Calorie Tracker,ios+android,3,2026-12-17
+86,Hypic - Photo Editor & AI Art,ios+android,-1,2026-12-17
+87,AI Catch: AI Video Generator,android,-1,2026-12-17
+88,Voices AI: Voice Changer,ios+android,7,2026-12-17
+89,Grammarly: AI Keyboard & Voice,ios+android,5,2026-12-17
+90,Leonardo.Ai - Image Generator,ios+android,0,2026-12-17
+91,Transcribe Audio To Text,android,1,2026-12-17
+92,AI Photo Generator: Muselab AI,android,-1,2026-12-17
+93,Pollo AI: AI Video & Image,ios+android,5,2026-12-17
+94,HiWaifu: AI Roleplay & Chat,android,2,2026-12-17
+95,AI Video Generator - AI Photo,android,5,2026-12-17
+96,AI Video Generator Viddo Maker,android,1,2026-12-17
+97,Gamma: AI Slides & PPT Maker,ios+android,4,2026-12-17
+98,UpFoto - AI Photo Enhancer,android,1,2026-12-17
+99,Vidix-AI Photo Video Generator,android,5,2026-12-17
+100,Precious: AI Baby Photoshoot,android,2,2026-12-17
+101,Home AI - AI Interior Design,ios+android,2,2026-12-17
+102,Hi Translate - Chat translator,android,4,2026-12-17
+103,AI Song Generator - Jukebox,ios+android,2,2026-12-17
+104,AI! Chatbot Agent－Ask & Chat,android,3,2026-12-17
+105,RepairBuddy: AI Repair & DIY,android,4,2026-12-17
+106,MePic－AI Photo Video Generator,android,4,2026-12-17
+107,Zapia: Personal AI Assistant,android,1,2026-12-17
+108,"AI Song Generator, Cover Music",android,3,2026-12-17
+109,AI Image Generator: ImagineArt,android,5,2026-12-17
+110,Ocean AI: AI Chatbot & Ask AI,android,3,2026-12-17
+111,Beat.ly: AI music video maker,android,8,2026-12-17
+112,Nerd AI - Tutor & Math Helper,android,5,2026-12-17
+113,AI Chat Assistant – ChatNow,ios,-1,2026-12-17
+114,VideoGPT - AI Video Generator,ios+android,1,2026-12-17
+115,Aspect: AI-Only Social Media,ios+android,1,2026-12-17
+116,vivago.ai - AI Image & Video,android,5,2026-12-17
+117,Tarteel: AI Quran Memorization,ios+android,1,2026-12-17
+118,Alta Daily: Digital AI Closet,ios,10,2026-12-17
+119,Revive: AI Photo Animator,ios+android,3,2026-12-17
+120,AI Music Video Generator: Yuna,ios+android,0,2026-12-17
+121,AI Chat・Ask Chatbot Assistant,android,2,2026-12-17
+122,AI Chat - Ask your AI Chatbot,android,8,2026-12-17
+123,Genspark AI Workspace,ios+android,4,2026-12-17
+124,Dance AI: AI Dance Video Maker,ios+android,1,2026-12-17
+125,"Reface: Face Swap, AI Headshot",android,1,2026-12-17
+126,HairGenie: AI Hairstyle Try-On,android,-2,2026-12-17
+127,Plaud: AI Work Companion,ios+android,2,2026-12-17
+128,WingAI: Your AI Wingman,android,4,2026-12-17
+129,DanceHit: AI Dance Generator,ios+android,6,2026-12-17
+130,AI Music & Song Generator,android,3,2026-12-17
+131,Scalio - Run Marketing 24/7,ios+android,0,2026-12-17
+132,AI Art Generator，Photo Enhance,android,2,2026-12-17
+133,Whispy AI: Create Your Story,ios+android,7,2026-12-17
+134,Runway: AI Image & Video,ios+android,5,2026-12-17
+135,Live Translator - AI Translate,ios+android,1,2026-12-17
+136,"Fantasia: AI chat, Story, Play",android,2,2026-12-17
+137,Sea Soul: AI Chat,android,0,2026-12-17
+138,Citrus 1 Tap Photo Enhancer AI,ios+android,8,2026-12-17
+139,Saylo: Your AI Creative World,android,2,2026-12-17
+140,GIO: AI Headshot Generator,ios+android,2,2026-12-17
+141,MelodyCraft - AI Music Maker,android,2,2026-12-17
+142,Fliki: AI Video Generator,android,2,2026-12-17
+143,Mira - AI Chat & Companion,ios+android,4,2026-12-17
+144,Question.AI - Chatbot&Math AI,ios+android,8,2026-12-17
+145,Lensa AI: Photo Editor,ios+android,11,2026-12-17
+146,Hark Pro,ios+android,2,2026-12-17
+147,Future Self™: AI Face Aging,android,2,2026-12-17
+148,Captions AI: Videos Subtitles,android,-3,2026-12-17
+149,AI Voice Chat Bot: Open Wisdom,android,5,2026-12-17
+150,Google Flow Music: AI Studio,ios+android,5,2026-12-17
+151,DancePop - AI Dance Video,android,0,2026-12-17
+152,AI Image Generator: Art Maker,android,7,2026-12-17
+153,ChatBox - AI Agent & Chatbot,ios+android,7,2026-12-17
+154,Winkit - AI Video Enhancer,android,4,2026-12-17
+155,AI Video Editor - Vidma Cut AI,android,-5,2026-12-17
+156,Kindroid: Your Personal AI,ios+android,5,2026-12-17
+157,ModsTune – AI Car Designer,android,-4,2026-12-17
+158,AI Voice Changer・Sound Effects,ios,10,2026-12-17
+159,"Linky AI: Chat, Play, Connect",android,6,2026-12-17
+160,キャラぷ - 物語はキミ次第・AIチャット,ios+android,3,2026-12-17
+161,Deep Think - AI Seek Chatbot,android,-4,2026-12-17
+162,Artvilize: AI Video Generator,android,7,2026-12-17
+163,MusicGPT - AI Song Generator,ios+android,-1,2026-12-17
+164,Chacha - AI Anime Chat,ios+android,2,2026-12-17
+165,Hula - AI Video Generator,android,-1,2026-12-17
+166,AI Phone:Call&Voice Translator,ios,7,2026-12-17
+167,Cycle AI: Interactive Stories,android,4,2026-12-17
+168,Genora AI – Chat Bot Assistant,ios,11,2026-12-17
+169,Tripo - AI 3D Model Generator,android,-2,2026-12-17
+170,Mervious: AI Photo & Video Art,android,8,2026-12-17
+171,AI Voice: Text to Speech TTS,android,3,2026-12-17
+172,Tuni: AI Music Video Maker,ios+android,4,2026-12-17
+173,Rizz - AI Dating Assistant,android,2,2026-12-17
+174,Chatbot - AI Smart Assistant,android,-4,2026-12-17
+175,Solvely - AI Study Tools,ios,6,2026-12-17
+176,Pocket - AI Personal Assistant,ios,-87,2026-12-17
+177,AI Video Enhancer & Editor,android,0,2026-12-17
+178,PopMaker – Creator AI Tool,ios+android,6,2026-12-17
+179,11XScore AI Football,android,1,2026-12-17
+180,BodBot AI Personal Trainer,android,2,2026-12-17
+181,Intimate - AI Girlfriend,android,2,2026-12-17
+182,Vidu - AI Video Generator,android,-10,2026-12-17
+183,AI Trend Photo Editor & Maker,ios,5,2026-12-17
+184,"AI Photo Video Editor, Enhance",ios,23,2026-12-17
+185,AI Video Generator: Livensa,android,12,2026-12-17
+186,AI Photo Restore With Music,android,8,2026-12-17
+187,Adapta One,ios,12,2026-12-17
+188,PixAI: AI Anime Art Generator,android,-2,2026-12-17
+189,AI GPT Generator-Text to Video,android,4,2026-12-17
+190,Creati：AI Image Video Maker,android,-1,2026-12-17
+191,Vera Health: AI for Clinicians,ios+android,-4,2026-12-17
+192,"Melozi: AI Song, Music Maker",android,-1,2026-12-17
+193,ChatGO: AI Chatbot Assistant,android,-8,2026-12-17
+194,AI Song Generator - Mozart,ios+android,1,2026-12-17
+195,Stemz: AI Tool for Musicians,android,-5,2026-12-17
+196,AI Video Generator: 3D AI Mix,android,0,2026-12-17
+197,AI Home Design: Interior DecAI,ios,5,2026-12-17
+198,AI Video Maker & Photo Editor,android,2,2026-12-17
+199,iris Dating: Find Love with AI,android,-7,2026-12-17
+200,Anijam: AI Video Maker,android,-2,2026-12-17
+201,Vincen - Your Super AI Agent,ios+android,0,2026-12-17
+202,Lumy－AI Photo Video Generator,android,2,2026-12-17
+203,Aippy: AI Game Maker,android,5,2026-12-17
+204,Poe - Fast AI Chat,android,7,2026-12-17
+205,Venice AI,ios+android,12,2026-12-17
+206,AI Photo Generator: ARTA,ios,3,2026-12-17
+207,Sutunes: AI Music & Song Maker,android,-4,2026-12-17
+208,Takallam AI: Learn Arabic,ios,8,2026-12-17
+209,Sondo - AI Music Video & AI MV,ios+android,3,2026-12-17
+210,AI Image Generator - CreArt,android,-4,2026-12-17
+211,Tattoo AI - Tattoo Design,ios+android,8,2026-12-17
+212,Drma: AI Short Drama Maker,android,3,2026-12-17
+213,Captiono: AI Subtitles,android,9,2026-12-17
+214,AI Music Video Generator:Enkio,android,7,2026-12-17
+215,Transkriptor - Speech to Text,ios+android,-5,2026-12-17
+216,Fizzz: AI Chat & Stories,android,7,2026-12-17
+217,invideo: AI Video Editor,android,-4,2026-12-17
+218,AI Song Generator - Zona,android,2,2026-12-17
+219,FANCLメンバーズ/お買い物・スキンメイト・AI肌測定,android,5,2026-12-17
+220,AI Photo Editor - AI Morph,android,-2,2026-12-17
+221,AI Video : Generator & Maker,android,8,2026-12-17
+222,ISEKAI ZERO: Anime AI Roleplay,android,4,2026-12-17
+223,Lovable: Build Apps With AI,ios,10,2026-12-17
+224,Soccer Tips AI - Scouter,android,7,2026-12-17
+225,Translator GO: AI Translate,ios+android,3,2026-12-17
+226,Liggo: Respuestas con IA,android,6,2026-12-17
+227,"ChatLLM: AI Chat, Bot & Agent",ios+android,7,2026-12-17
+228,GoPhoto:AI Photo & Video Maker,ios,7,2026-12-17
+229,Ball AI - Basketball Training,ios+android,10,2026-12-17
+230,Posely: AI Car Photo & Video,ios+android,6,2026-12-17
+231,Gravl: AI Personal Trainer,ios,14,2026-12-17
+232,Chat Smith: AI Chatbot & Agent,ios+android,-27,2026-12-17
+233,Replit: AI for Work,ios,13,2026-12-17
+234,‎AI Remodel — Interior Design,ios,9,2026-12-17
+235,Popia Story: interactive world,android,-8,2026-12-17
+236,Kiva: AI Product Video & Ads,ios+android,2,2026-12-17
+237,Claude Duet,ios+android,23,2026-12-17
+238,AI Video Generator: 3D FlixAI,android,4,2026-12-17
+239,AI Story Generator Novel Maker,android,1,2026-12-17
+240,AI Chatbot & Design Assistant,ios,1,2026-12-17
+241,Famefy: AI Live Stream & Fans,ios,-11,2026-12-17
+242,Crushie AI,android,-5,2026-12-17
+243,AI Video Generator - Vimo AI,ios+android,9,2026-12-17
+244,ReShoot: AI Face Photo Editor,ios,26,2026-12-17
+245,Miuci AI: AI Photo & Video Gen,android,4,2026-12-17
+246,Flexi AI Tutor & Homework Help,android,1,2026-12-17
+247,Cuddmi: AI Companion Chat,ios,17,2026-12-17
+248,Rythmix: AI Music & Song Maker,ios+android,3,2026-12-17
+249,Animator - AI photo dance,android,4,2026-12-17
+250,Muvio - AI Music Video Maker,ios+android,23,2026-12-17
+251,Nexus - AI Video Generator,android,-3,2026-12-17
+252,Umagic: AI Video Generator,android,10,2026-12-17
+253,Rosytalk: AI Character Chat,android,6,2026-12-17
+254,AI Home Design - Decor,android,-4,2026-12-17
+255,AI Video Generator : SelfyzAI+,android,2,2026-12-17
+256,Chatbot AI - Chat & Ask AI,android,-1,2026-12-17
+257,Object Removal AI Retouch,ios,-32,2026-12-17
+258,Renew - Old Photo Restoration,android,-2,2026-12-17
+259,AI Video&AI Kiss&AI Hug-VidyAI,android,-1,2026-12-17
+260,Logo Maker - AI Art Design,android,-6,2026-12-17
+261,Quillbot: AI Writing Assistant,ios+android,7,2026-12-17
+262,AI Song: AI Music Generator,ios,5,2026-12-17
+263,Days AI - AI Art & OC Creator,ios+android,9,2026-12-17
+264,Model Face AI,android,1,2026-12-17
+265,MusicLab：AI Song & Music Video,ios+android,-2,2026-12-17
+266,AI Photo - Image Generator,android,10,2026-12-17
+267,RoomGPT AI - Interior Design,android,2,2026-12-17
+268,AI Song & Lyric Generator,android,7,2026-12-17
+269,Dreamina AI: Image&Video Maker,ios+android,8,2026-12-17
+270,Gemoji: Emoji Maker - AI Emoji,ios,8,2026-12-17
+271,SpeakApp AI: Sprache zu Text,ios,23,2026-12-17
+272,GenV - AI Video Generator,android,-1,2026-12-17
+273,AI Remodel - Interior Design,android,-12,2026-12-17
+274,AI Translator: Voice & Screen,android,5,2026-12-17
+275,Archo – AI Interior Design,android,-1,2026-12-17
+276,Hug My Younger Self AI,android,10,2026-12-17
+277,AI Decor - AI Home Design,ios,10,2026-12-17
+278,Enkio: AI-Musikvideo-Generator,ios,new,2026-12-17
+279,Retake AI: Face & Photo Editor,android,2,2026-12-17
+280,Moescape: AI Character Chat,android,5,2026-12-17
+281,iLands: Raise Your Sole AI,android,3,2026-12-17
+282,AI Emoji: Swipemoji,ios,7,2026-12-17
+283,MistyPix: AI Image Generator,android,13,2026-12-17
+284,Mitu AI: Prank Video Generator,android,-2,2026-12-17
+285,Hazechat- AI Chat & Friends,android,5,2026-12-17
+286,Remodel AI - Home Design,ios+android,-6,2026-12-17
+287,Chatbot AI Assistant ChatPrime,ios,37,2026-12-17
+288,Meshy AI: 3D Print Model Maker,ios+android,5,2026-12-17
+289,AI Translate - All language,android,2,2026-12-17
+290,Genius Art: Image AI Generator,android,-2,2026-12-17
+291,AI Song Music Generator: Muzio,ios,7,2026-12-17
+292,Home Guru- AI Interior Design,android,0,2026-12-17
+293,Arvin® - AI Logo Maker,ios+android,2,2026-12-17
+294,Lynix: AI Photo & Video Maker,android,3,2026-12-17
+295,Magnific: AI Image Generator,ios+android,5,2026-12-17
+296,AI Photo Enhancer - PixLift,android,8,2026-12-17
+297,Quiz AI: AI Homework Helper,ios+android,14,2026-12-17
+298,Notta-Transcribe Audio to Text,android,-84,2026-12-17
+299,AI Photo Enhancer and Remover,android,7,2026-12-17
+300,OpusClip - AI Video Clipping,android,2,2026-12-17
+301,AI Hair Style Studio: Try On,android,0,2026-12-17
+302,Photora - AI Family Maker,android,5,2026-12-17
+303,Base44: Build Apps with AI,ios+android,-59,2026-12-17
+304,VocalMe: AI Music Generator,ios,12,2026-12-17
+305,似顔絵アプリ、写真イラスト化 、動画生成ai :Picora,ios,0,2026-12-17
+306,Deco - AI Home Design,ios+android,2,2026-12-17
+307,Plug AI: Texting Assistant,ios,7,2026-12-17
+308,Dressly: AI Outfit Maker,android,2,2026-12-17
+309,My Translator - AI Translate,ios,6,2026-12-17
+310,KP AI Music & Song Maker,android,7,2026-12-17
+311,Zeemo: AI Video&Auto Captions,android,-8,2026-12-17
+312,Face Swap Video - Faceswapp AI,android,18,2026-12-17
+313,"Future Baby Generator, AI Baby",android,-1,2026-12-17
+314,Maison AI: Home Design,ios,5,2026-12-17
+315,Pose: Photo AI Video Generator,android,-6,2026-12-17
+316,Voxy : Your AI Friend,android,10,2026-12-17
+317,Home Style AI: Interior Design,ios,10,2026-12-17
+318,Genera: AI Video Generator,android,0,2026-12-17
+319,Pippa - AI Roleplay & Chat,android,6,2026-12-17
+320,AI Photo Enhancer: Gen Art,android,0,2026-12-17
+321,AI Movie Maker - Filmit,ios,20,2026-12-17
+322,Vividix: AI Video & Photo,android,12,2026-12-17
+323,MoboDrama - AI Comic Dramas,ios+android,19,2026-12-17
+324,Lingox: AI Language Tutor,android,5,2026-12-17
+325,Higgsfield: AI Video Maker・,ios,73,2026-12-17
+326,Anijam：AI動画メーカー,ios,7,2026-12-17
+327,AI Photo - AI Video Generator,android,17,2026-12-17
+328,Poppy:AI Roleplay Chat,android,-6,2026-12-17
+329,AniFlow - AI Anime Video Maker,ios+android,11,2026-12-17
+330,Prompt Gallery - AI Prompts,android,-2,2026-12-17
+331,Emberly: AI Photo Generator,android,7,2026-12-17
+332,KissMe Ai Kiss Video Generator,android,7,2026-12-17
+333,Rendio - AI Romance Studio,android,14,2026-12-17
+334,ReelFig: AI Video Generator,android,-3,2026-12-17
+335,AI Music: Song & Voice Maker,ios,18,2026-12-17
+336,CoeFont Interpreter,android,9,2026-12-17
+337,Pavo - AI Image & Video Maker,ios+android,-14,2026-12-17
+338,Studley: AI Study Tutor,ios,11,2026-12-17
+339,OneSearch: DeepSearch Finder,android,-26,2026-12-17
+340,AI Art Magic - Photo Creator,android,6,2026-12-17
+341,Studyflash: KI-Lernapp,ios,17,2026-12-17
+342,Rymo: AI Music Video Maker,android,1,2026-12-17
+343,SeaArt AI: Photo & Video Maker,android,-7,2026-12-17
+344,Beautix - AI Hair Changer,android,11,2026-12-17
+345,AI Voice to Text - Superflow,ios,9,2026-12-17
+346,Granola - AI Meeting Notes,ios,26,2026-12-17
+347,Framly - AI Photo Video Maker,android,9,2026-12-17
+348,Vyrid - AI Photo Maker,android,13,2026-12-17
+349,AIBoy - Virtual AI Boyfriend,android,2,2026-12-17
+350,Shortoo - AI Dramas & Comics,android,2,2026-12-17
+351,ReStyle - Penteado IA Virtual,ios,11,2026-12-17
+352,Zurna: AI Song & Music Maker,ios+android,56,2026-12-17
+353,"FotoPro: AI Art, Image & Video",android,11,2026-12-17
+354,Nomi: AI Companion with a Soul,ios+android,61,2026-12-17
+355,AI Mirror: AI Photo & Video,android,-34,2026-12-17
+356,Landscape Design - AI Garden,android,12,2026-12-17
+357,MyTunes : AI Music Generator,ios,-9,2026-12-17
+358,Minds - Authentic Intelligence,ios,48,2026-12-17
+359,Okudu AI - Create stories,ios+android,0,2026-12-17
+360,Ai Image To Video Generator,android,17,2026-12-17
+361,Piclux: AI Photo Studio,android,14,2026-12-17
+362,Cartoon AI Photo Art Creator,android,22,2026-12-17
+363,Tyvix - AI Song Generator,android,4,2026-12-17
+364,SchoolMouv - AI Tutor & Quiz,android,9,2026-12-17
+365,Spellai - AI Art Maker,ios+android,-30,2026-12-17
+366,CoeFont通訳 - 音声翻訳・AI同時通訳アプリ,ios,22,2026-12-17
+367,Heidi — AI Care Partner,ios,-7,2026-12-17
+368,AI Face Styles: Photo Editor,android,-2,2026-12-17
+369,Ask Me Anything - AI Chatbot,android,36,2026-12-17
+370,Pixlure - AI Art Effects,ios,23,2026-12-17
+371,AI Wicked,android,new,2026-12-17
+372,Casanova AI: Rizz Assistant,android,-15,2026-12-17
+373,PhotoApp - AI Photo Enhancer,android,-36,2026-12-17
+374,ALLCRIC-AI Cricket Predictions,ios+android,-3,2026-12-17
+375,MagicLook AI,ios,-5,2026-12-17
+376,Melting – AI Romance Chat,android,6,2026-12-17
+377,AI Tattoo Design: ArtReel,android,1,2026-12-17
+378,Flixart - AI Photo Generator,android,-2,2026-12-17
+379,Captions AI - Auto Captions,android,new,2026-12-17
+380,SnapHome: AI Interior Design,android,-30,2026-12-17
+381,Udio: AI Music Maker & Studio,ios,new,2026-12-17
+382,ImagineArt: AI Video Generator,ios,new,2026-12-17
+383,Lumpix - AI Photo Generator,android,2,2026-12-17
+384,MV AI Song Music Video Maker,android,-5,2026-12-17
+385,Outfityz: AI Outfit Swap,android,4,2026-12-17
+386,Artisol - AI Video Generator,android,-12,2026-12-17
+387,AI Music - Generator,ios,new,2026-12-17
+388,Videoleap: AI Video Editor,android,-19,2026-12-17
+389,Landscape Design - AI Garden,ios+android,1,2026-12-17
+390,AI Photo Studio: Art Magic,android,-27,2026-12-17
+391,Honeydew: Recipes & Meal Plans,ios,-5,2026-12-17
+392,Mera Ai,android,new,2026-12-17
+393,Roop AI,android,4,2026-12-17
+394,Song AI: AI Song Generator,ios,38,2026-12-17
+395,Genix Art: AI Art Generator,android,-8,2026-12-17
+396,Try Hairstyles-AI Change Color,android,-5,2026-12-17
+397,AIイラスト - UniDream 無制限でAI絵描きアプリ,ios,new,2026-12-17
+398,MagicLight:AI Long Video Maker,android,-6,2026-12-17
+399,Hairify - AI Hairstyle Try On,ios,22,2026-12-17
+400,WhatsPGT AI Turbo Chat,android,3,2026-12-17
+401,niji・journey - AI Anime Art,ios+android,-7,2026-12-17
+402,Vozo AI Video Translator & Dub,android,-19,2026-12-17
+403,Nuvori: AI Video Generator,android,-22,2026-12-17
+404,AI Music Video Generator・Shoom,ios,-2,2026-12-17
+405,AI英会話 無限にトークできる-エンドレス,ios,7,2026-12-17
+406,Toki,android,-6,2026-12-17
+407,Her.AI - Funny Chat Friend,android,-75,2026-12-17
+408,DreamShot - AI Image & Video,android,-9,2026-12-17
+409,Comu: KI-Sprachrekorder,ios,45,2026-12-17
+410,Woola - AI Photo Enhancer,android,-14,2026-12-17
+411,AI Marvels - AI Photo & Video,android,17,2026-12-17
+412,CozyAI - AI Home Design,ios,-2,2026-12-17
+413,OnStage: AI Product Video & Ad,ios,28,2026-12-17
+414,Mods: AI Car Designer & Tuning,ios,44,2026-12-17
+415,FreeMilk: Unlimited AI Coding,ios,21,2026-12-17
+416,Ruby-AI Mate Now,android,24,2026-12-17
+417,Fish Audio,ios,new,2026-12-17
+418,AI Image to 3D Model Maker,android,0,2026-12-17
+419,Decor AI: AI Interior Design,ios+android,4,2026-12-17
+420,TiKie: AI Fantasy & Roleplay,android,7,2026-12-17
+421,Character AI Photo Generator,android,-4,2026-12-17
+422,Vexa: AI Video & Photo Maker,android,-15,2026-12-17
+423,Wave AI Note Taker & Recorder,android,-14,2026-12-17
+424,"NestAI: AI Home, Room Planner",android,0,2026-12-17
+425,Socratic AI - Homework Helper,ios,-14,2026-12-17
+426,Penny Stocks AI Screener Bot,android,-13,2026-12-17
+427,LoveMode: Pretty AI Girlfriend,android,3,2026-12-17
+428,"AIイラスト,画像生成,消しゴムマジック - Pictor",ios,1,2026-12-17
+429,Rosie-Fancy AI Chatbot,android,-28,2026-12-17
+430,Eliott | Tuteur IA & Révisions,ios,-26,2026-12-17
+431,CoinScope: AI Identifier,android,-11,2026-12-17
+432,Lumo by Proton,android,-16,2026-12-17
+433,Creati: Gen AI Content Creator,ios,13,2026-12-17
+434,AI Song & Music Maker-Musicful,android,3,2026-12-17
+435,"Persona AI: Chat, Story, Play",android,14,2026-12-17
+436,"dotdotdot: AI Romance, Stories",android,-1,2026-12-17
+437,Mureka: AI Radio & Music Maker,ios+android,114,2026-12-17
+438,RotoBot - AI Sports Insights,ios,-16,2026-12-17
+439,AI Catch: AI Video Generator,ios,38,2026-12-17
+440,Keily-AI Soulmate Chat,android,24,2026-12-17
+441,"AI Art Generator: Photo, Anime",ios,2,2026-12-17
+442,Talk AI : Traducteur Vocal,ios,46,2026-12-17
+443,VidFox: AI Photo Video Maker,android,-10,2026-12-17
+444,AIアシスタントくん - 宿題・悩み相談もOKな日本語AI,ios,35,2026-12-17
+445,AI Song Generator - Zona,ios,-31,2026-12-17
+446,カロミー：ダイエット・AIカロリー計算＆食事記録・体重管理,ios,19,2026-12-17
+447,Stem Split - AI Vocal Remover,ios,40,2026-12-17
+448,Shoom・AI Music Video Generator,android,-23,2026-12-17
+449,"AI Chat, Live Your Story: Niru",android,7,2026-12-17
+450,Artspire: AI Video Generator,android,2,2026-12-17
+451,PixGen: AI Photo Editor,android,-17,2026-12-17
+452,AI ChatBot Assistant - Cuda AI,android,9,2026-12-17
+453,ラビダビ - AIキャラとロールプレイチャット,ios,74,2026-12-17
+454,TransGull - AI Live Translator,android,-15,2026-12-17
+455,Flashloop: AI Video Generator,ios+android,-13,2026-12-17
+456,Dream Girl : Chat AI,android,-9,2026-12-17
+457,Bella-Anime AI Friend,android,-13,2026-12-17
+458,SynClub:AI Chat & Make Friends,android,-27,2026-12-17
+459,Midas: AI Car Modification,android,-11,2026-12-17
+460,Lumera AI: Food Video Maker,ios,18,2026-12-17
+461,Brainly: AI Homework Helper,android,7,2026-12-17
+462,Age Changer - Future Face AI,android,10,2026-12-17
+463,Trade AI: Chart AI Analysis,ios,112,2026-12-17
+464,Room Design AI: Home Decor,android,-7,2026-12-17
+465,Code AI - Chatbot IA português,ios,31,2026-12-17
+466,Sprachmemos & Transkription,ios,-15,2026-12-17
+467,Jam AI - AI Songs & Music,ios,-4,2026-12-17
+468,Roomly - AI Interior Design,ios,3,2026-12-17
+469,Offload AI,ios,-2,2026-12-17
+470,Playground: AI Design & Editor,ios,-90,2026-12-17
+471,GummiVio: AI Video Generator,android,-1,2026-12-17
+472,"AI Logo Maker, AI Design: Hexa",ios+android,8,2026-12-17
+473,Sweet AI - Chat Dreams,android,-7,2026-12-17
+474,Botify AI: Chatbot & Companion,android,0,2026-12-17
+475,Heartwink AI,android,-13,2026-12-17
+476,Anime Filter - Photo to Anime,android,0,2026-12-17
+477,Hangjam: AI Chat and Roleplay,android,-8,2026-12-17
+478,Narrator's Voice - TTS,android,4,2026-12-17
+479,Cue: AI Note Taker & Recorder,ios,25,2026-12-17
+480,Fala Para Texto Transcrever IA,ios,10,2026-12-17
+481,EpNova-AI Dramas Video Maker,android,-26,2026-12-17
+482,Spaace It: AI Interior Design,android,7,2026-12-17
+483,GolfFix AI Golf Swing Analyzer,ios+android,24,2026-12-17
+484,RoomGPT ™ - AI Interior Design,ios,46,2026-12-17
+485,AI音楽生成器 & AI作曲 - Sonus,ios,32,2026-12-17
+486,Melia-Soulmate AI Friend,android,-11,2026-12-17
+487,Lumina - Your AI Confidant,android,5,2026-12-17
+488,Coloryz: AI Photo Editor,android,-7,2026-12-17
+489,Cute AI - Immersive Chat,android,-44,2026-12-17
+490,AI Photo Generator－Enhance Pic,android,3,2026-12-17
+491,Nano Banana AI: Pro Banana Ai,android,-8,2026-12-17
+492,Luvlinx - AIキャラチャットで彼氏や恋人と会話,ios,24,2026-12-17
+493,Replika: My AI Friend,ios+android,-34,2026-12-17
+494,SongAI - AI Music Generator,android,-21,2026-12-17
+495,IF Drama Chat: AI Video,ios,8,2026-12-17
+496,WOMBO Dream - AI Art Generator,android,4,2026-12-17
+497,Gênio IA: Gravador de aulas,ios,16,2026-12-17
+498,One More Shot - AI Music Video,ios,-60,2026-12-17
+499,AI Home Design - Ruma,ios,-14,2026-12-17
+500,DeepZik | AI music generator,android,1,2026-12-17
+501,InFlux - AI Video Generator,android,-6,2026-12-17
+502,Cotomo（コトモ：AIチャット・おしゃべりAI）,ios,-76,2026-12-17
+503,DeepLove AI：Dream AI Love Chat,android,-6,2026-12-17
+504,RevReel: AI Car Edits,ios,16,2026-12-17
+505,AI Photo Try On - Clothes Swap,android,new,2026-12-17
+506,Vocal Remover & Stem Splitter,android,-7,2026-12-17
+507,Faceplay: AI Video Photo Maker,android,1,2026-12-17
+508,AiFans: AI That Feels Real,ios,33,2026-12-17
+509,TipsPro AI: Match Prediction,android,-3,2026-12-17
+510,AI Home Decor-Interior Design,ios,-60,2026-12-17
+511,画像生成AI AIイラスト AIアート - TryArt,ios,-13,2026-12-17
+512,ReelMe: AI Photo & Video,ios,35,2026-12-17
+513,Logo Maker - AI Art Design,ios,-22,2026-12-17
+514,AI Car Mods: Modify & Designer,ios,11,2026-12-17
+515,Anime AI - Photo Creator,android,0,2026-12-17
+516,DaVinci - Image Generator AI,ios+android,-233,2026-12-17
+517,Jolie-AI Chat Story,android,-33,2026-12-17
+518,Fravix - AI Photo Generator,android,-16,2026-12-17
+519,Talkie: Creative AI Community,android,-471,2026-12-17
+520,SelfyzAI: AI Video Generator,android,4,2026-12-17
+521,Bloomi: AI Friend with a Life,android,-27,2026-12-17
+522,Trend AI - Happy Chat Anytime,android,12,2026-12-17
+523,Momo: AI Photo & Video Maker,android,6,2026-12-17
+524,AI Generator - Photo Revive,ios,24,2026-12-17
+525,Face Dance: AI Photo Animator,android,7,2026-12-17
+526,VifunAI : AI Video Generator,android,-40,2026-12-17
+527,starryai - AI Art Generator,android,6,2026-12-17
+528,Chat Me : Talk to Her AI,android,-23,2026-12-17
+529,Cry Analyzer AI Baby Tracker,android,-19,2026-12-17
+530,Patrix: Create AI Art Photos,android,1,2026-12-17
+531,AIApply: AI Job Search & Apply,ios,12,2026-12-17
+532,Music AI: MV Video Generator,android,6,2026-12-17
+533,Ideogram AI - Image Generator,ios,13,2026-12-17
+534,AI Car Modifications - CarMod,android,-23,2026-12-17
+535,Wonder - AI Art Generator,android,9,2026-12-17
+536,Hype AI - AI Photo & Video,android,-8,2026-12-17
+537,Tattooist: AI Tattoo Generator,ios+android,2,2026-12-17
+538,HairHunt: AI Hairstyle Try-On,android,15,2026-12-17
+539,Arch - AI Home Design,ios+android,3,2026-12-17
+540,"House AI: AI Room Design, Home",ios,-22,2026-12-17
+541,Vikk - AI Lawyer & Legal Help,android,-18,2026-12-17
+542,PPT AI: Presentation Maker App,ios,3,2026-12-17
+543,AI Photos & Video Maker App,android,-31,2026-12-17
+544,Face Swap - Photo Editor AI,android,19,2026-12-17
+545,Easy Prompt - Ai Video Prompt,android,-9,2026-12-17
+546,Treblo - AI Music,ios,4,2026-12-17
+547,ARTA: AI Art & Photo Generator,android,-25,2026-12-17
+548,Afterglow: AI Video Maker,android,1,2026-12-17
+549,Remodel AI - Home Design,android,-28,2026-12-17
+550,Pixelup - AI Photo Enhancer,android,4,2026-12-17
+551,Ora AI: Générateur d’images IA,ios,-14,2026-12-17
+552,AI Photo Generator - AURA AI,android,3,2026-12-17
+553,Sparkle - Anime GF AI,android,33,2026-12-17
+554,Decor AI: Room & Home Design,ios,-40,2026-12-17
+555,Susan - AI Anime Chat,android,3,2026-12-17
+556,Mozart AI: Song Generator,ios,-30,2026-12-17
+557,PerfectSkin - AI Skin Coach,ios,27,2026-12-17
+558,AI Video Generator - LUHM,ios,55,2026-12-17
+559,Solmi: AI Music Video Maker,android,-7,2026-12-17
+560,AI Background Remover - Eraser,ios,-107,2026-12-17
+561,SingUp: AI Music Generator,android,-2,2026-12-17
+562,Suka:AI Character&AI Story,android,-43,2026-12-17
+563,AI Home Design - Interium,ios,19,2026-12-17
+564,Kayo AI: Character Roleplay,android,9,2026-12-17
+565,FaceMagic: AI Videos & Photos,android,42,2026-12-17
+566,Daleel AI : Coran & Hadith,ios,-1,2026-12-17
+567,Miu Ai: Photo Video Generator,ios,-10,2026-12-17
+568,AI Music: Cover & Song Maker,android,-7,2026-12-17
+569,Home Interior Decor: AI Design,ios+android,-1,2026-12-17
+570,Stencil AI - Tattoo Schablone,ios,new,2026-12-17
+571,Manga AI - AI Comic Generator,android,-36,2026-12-17
+572,VibeMe AI: Playable Studio,android,4,2026-12-17
+573,メローズ AI彼女・AI彼氏とAIキャラチャット・画像生成,ios,6,2026-12-17
+574,Ailo: IA de delivery do iFood,ios,28,2026-12-17
+575,AI Logo Generator Logo Maker,android,-35,2026-12-17
+576,Genie: AI Photo Video Editor,android,new,2026-12-17
+577,Designest: AI Home Design,android,-21,2026-12-17
+578,rackline.ai - AI Deer Scoring,ios+android,-9,2026-12-17
+579,Garden AI - Landscape Design,android,-19,2026-12-17
+580,Stipop: AI Chat·Virtual Dating,android,-10,2026-12-17
+581,AI Video Generator - Vidmor,ios,0,2026-12-17
+582,AI for Kids・Askie,android,-8,2026-12-17
+583,Wann-AI Video&Image Generator,android,2,2026-12-17
+584,AI Video Generator-HiCut,android,-4,2026-12-17
+585,LUNA | 月に住む英会話パートナー,ios,-18,2026-12-17
+586,Character.Me: AI Chat & Story,android,-14,2026-12-17
+587,AI Video Generator - Vixel,ios,22,2026-12-17
+588,Friday: AI E-mail Assistant,android,3,2026-12-17
+589,Remove Objects:AI Photo Editor,ios,-129,2026-12-17
+590,MindLove-AI Story Joy,android,-2,2026-12-17
+591,Mojify: AI Emoji Maker,android,-14,2026-12-17
+592,AI Avatar Creator & Cartoonify,android,-5,2026-12-17
+593,Songria — AI Song Generator,android,-22,2026-12-17
+594,Fulltrack AI,android,-229,2026-12-17
+595,Caveduck - AI Character Chat,android,5,2026-12-17
+596,Rithmm: AI Sports Predictions,ios+android,5,2026-12-17
+597,Lura AI: AI Photo Generator,android,-5,2026-12-17
+598,Fantasy AI: RP & Companions,android,-3,2026-12-17
+599,HomeMagic: AI Interior Design,android,-1,2026-12-17
+600,Tune AI Music & Song Maker,ios,32,2026-12-17
+601,Thrifty: AI Profit Identifier,ios,new,2026-12-17
+602,PixelChat - AI Character Chat,android,-24,2026-12-17
+603,AI Maker: Photo Video Creator,ios,45,2026-12-17
+604,People Finder AI Deep Search,android,-14,2026-12-17
+605,AI Outfit: Try On Clothes,android,-11,2026-12-17
+606,ManPick: My Perfect AI,android,0,2026-12-17
+607,Guru AI | Solve any Exercise,android,4,2026-12-17
+608,DALL E 3 AI Art Generator,ios,0,2026-12-17
+609,Chatlulu: AI Video & Photo,android,3,2026-12-17
+610,画像生成AI,ios,164,2026-12-17
+611,HairLook: AI Hairstyle Try On,android,-12,2026-12-17
+612,Movify: AI Video Generator,android,-23,2026-12-17
+613,Songdio - AI音楽生成・作曲・カバー・AI MV,ios,-17,2026-12-17
+614,MediSearch AI,ios,-21,2026-12-17
+615,Toonly: AI Story & Comic Maker,android,-10,2026-12-17
+616,Honey & Roleplay AI Chatbot,android,-6,2026-12-17
+617,Cost AI: Construction Estimate,android,-2,2026-12-17
+618,Dawn AI - Avatar generator,ios,6,2026-12-17
+619,Avenlo – AI Character Chat,android,0,2026-12-17
+620,AI Music Generator PRO X,ios,1,2026-12-17
+621,Homely AI - Interior Design,ios,-24,2026-12-17
+622,Couple AI - AI Photo Generator,android,0,2026-12-17
+623,AI Image Generator & Editor !,ios,19,2026-12-17
+624,AI Video Generator - OpenVideo,ios,new,2026-12-17
+625,スタンプAI - ペットや子どもの写真1枚からスタンプ作成,ios,21,2026-12-17
+626,ビデオ消しゴム・動画消す: AI Object Eraser,ios,21,2026-12-17
+627,Nano Home: AI Interior Design,android,-11,2026-12-17
+628,AI Hair Try On & Color Changer,android,-5,2026-12-17
+629,Interview Man: Live AI Copilot,ios,new,2026-12-17
+630,GG AI Football Predictions,ios,14,2026-12-17
+631,AI Canvas - Gerador de arte,ios,-4,2026-12-17
+632,VocalMe Music: AI Cover Songs,android,-28,2026-12-17
+633,Solmi: KI Musikvideo Maker,ios,24,2026-12-17
+634,AI Real-time Translator,ios,-1,2026-12-17
+635,Barebone - AI Stock Research,ios,4,2026-12-17
+636,Orvani: AI Video Generator,android,-16,2026-12-17
+637,Flux AI: Video Photo Generator,ios,-3,2026-12-17
+638,Drawly: AI Art & Photo Editor,android,2,2026-12-17
+639,Med GPT: Assistant médical IA,ios,41,2026-12-17
+640,Interview Pilot: AI Copilot,ios,-26,2026-12-17
+641,AI Photo Music Video Maker,android,11,2026-12-17
+642,MyEdit: AI Image Generator,android,3,2026-12-17
+643,Future Baby Generator - GenArt,android,11,2026-12-17
+644,Minutes: AI Meeting Note Taker,ios,11,2026-12-17
+645,ViralPet: AI Pet Video Maker,android,-20,2026-12-17
+646,Bestie AI（ベスティー）: 話して、癒やして、愛して,ios,25,2026-12-17
+647,LINNÉ LENS - かざすAI図鑑,ios,2,2026-12-17
+648,Solo - AI Marketing Team,ios,2,2026-12-17
+649,Wapply : Emploi & CV par IA,ios,106,2026-12-17
+650,Pika - AI Video,ios,46,2026-12-17
+651,TattooInk: AI Tattoo Generator,android,-15,2026-12-17
+652,JoyClip AI,android,-1,2026-12-17
+653,Mobile IDE for Antigravity AI,ios,45,2026-12-17
+654,Poster maker AI : Banner Maker,android,6,2026-12-17
+655,Recraft: AI Images and Videos,ios,-38,2026-12-17
+656,Rebrand - AI Logo Maker,ios,10,2026-12-17
+657,W Rizz: Rizz AI Keyboard,android,new,2026-12-17
+658,Renovate AI - Home Remodel App,ios+android,-30,2026-12-17
+659,Man Ai Hairstyle Photo Editor,android,3,2026-12-17
+660,AI Voice Changer: TTS,android,5,2026-12-17
+661,PropGPT: AI Props Analysis,android,-24,2026-12-17
+662,ThriftLens: AI Thrift Profit,ios,-44,2026-12-17
+663,Remeshy: Impressão 3D IA,ios,-7,2026-12-17
+664,AI illustration plus,android,-3,2026-12-17
+665,Sticky - AI Game Maker,ios,-36,2026-12-17
+666,一撃くん - ボートレース穴予想特化AI by マクール,ios,24,2026-12-17
+667,mimel :AIチャットで推しとの恋愛・夢小説を現実に,ios,53,2026-12-17
+668,MECH AI Mechanic: Car Repair,android,-4,2026-12-17
+669,AI Room Planner: Home Design,android,0,2026-12-17
+670,Gerador de Imagem IA Farba,ios,14,2026-12-17
+671,Moment AI: Easy AI Video Maker,android,-4,2026-12-17
+672,AI Car Designer & Mods: Revvd,ios,10,2026-12-17
+673,Langzy: AI Language Tutor,android,-30,2026-12-17
+674,Dr.Oracle AI Medical Assistant,ios+android,-4,2026-12-17
+675,AI Video&AI Photo Maker-VidNex,android,-49,2026-12-17
+676,Receitei: Receitas com IA,ios,112,2026-12-17
+677,Plaitoon: AI Character Chat,ios,-18,2026-12-17
+678,IA Videos: AI Video Generator,ios,-15,2026-12-17
+679,AI Clothes Changer - Adiz Ai,android,10,2026-12-17
+680,VIXO: AI Video Generator,ios,28,2026-12-17
+681,Music AI - MV Video Generator,ios,73,2026-12-17
+682,Chartnote: AI Medical Scribe,ios,-14,2026-12-17
+683,Plant Identifier - AI Plants,android,-4,2026-12-17
+684,Dolly - Your AI Doll Girl Chat,android,-81,2026-12-17
+685,Veeo: Fast AI Video,android,1,2026-12-17
+686,Fieldy - AI note taker,android,-9,2026-12-17
+687,Apparel AI : Outfit Generator,ios,4,2026-12-17
+688,VidEffect-AI Effects Maker,android,4,2026-12-17
+689,SeaArt AI アート作成,ios,4,2026-12-17
+690,「AutoMemoアプリ」自動で文字起こしができる,ios,-17,2026-12-17
+691,Cut.Pro: Cortes e Vídeo com IA,ios,-6,2026-12-17
+692,SeeGen AI: Seedance 2.0 & 2.5,android,17,2026-12-17
+693,Sora Style AI Video: SorAI,android,8,2026-12-17
+694,Tattoo Generator: AI Tattoo,android,0,2026-12-17
+695,Mody : AI Car Modifications,ios,2,2026-12-17
+696,Beatz: AI Song・Cover Generator,ios,3,2026-12-17
+697,DSeek - Your AI Assistant,ios+android,-21,2026-12-17
+698,Lens AI: Identify Anything,ios,4,2026-12-17
+699,AI Home & Room Design: DecoAI,android,5,2026-12-17
+700,1min AI,ios,3,2026-12-17
+701,AI画像生成アプリ&AI動画生成&AI写真-PixDream,ios,28,2026-12-17
+702,EveryGen: AI In One Generator,ios,-67,2026-12-17
+703,AI Image Generator,android,-8,2026-12-17
+704,AI動画・音楽: DoReMi,ios,-26,2026-12-17
+705,MadeYu 寐慾 - AI画像 & 動画生成,ios,-75,2026-12-17
+706,Dreamerland - AI Art & Video,ios,12,2026-12-17
+707,FaceAlly: AI Baby & Age Editor,ios,45,2026-12-17
+708,"Sogni: AI Image, Video & Music",ios,-27,2026-12-17
+709,Smoothspeak: AI Dating Coach,android,2,2026-12-17
+710,ReelMe AI: Art Video Generator,android,2,2026-12-17
+711,AI Video Generator - Pixaflow,android,-53,2026-12-17
+712,Pixvi: AI Video & Image,android,-12,2026-12-17
+713,KI Meeting-Notizen - Jamie,ios,9,2026-12-17
+714,Home Interior - AI Designer,android,-1,2026-12-17
+715,GGNote - AI耳コピ ギター・ベースTAB譜,ios,-10,2026-12-17
+716,AI Home Design - Renovo,android,-10,2026-12-17
+717,Tattoo AI Designer & Generator,ios,-2,2026-12-17
+718,Glora AI: Photo & Video Editor,android,12,2026-12-17
+719,Homely: AI Home Decor,android,-3,2026-12-17
+720,Rosebud: AI Journal & Diary,android,-46,2026-12-17
+721,Vidfig: AI Video Maker,android,24,2026-12-17
+722,Tunee : Musique et Clips IA,ios,-12,2026-12-17
+723,AI Video Generator: Video AI,ios,11,2026-12-17
+724,Nose Job Simulator AI: Nosefix,android,-7,2026-12-17
+725,Ripple: AI Fishing Assistant,android,-1,2026-12-17
+726,SUPPART: AI Image Creator,ios+android,-19,2026-12-17
+727,AI Hair Color Changer & Try On,android,-8,2026-12-17
+728,AI Interior Design: Home Plan,android,9,2026-12-17
+729,Artimind - AI Video Generator,ios,13,2026-12-17
+730,Nsketch : Vidéos virales IA,ios,29,2026-12-17
+731,Sogni Create AI Generator,android,8,2026-12-17
+732,PixClip: AI Video&Image Maker,android,0,2026-12-17
+733,ECG Buddy | ECG Analysis AI,android,10,2026-12-17
+734,DealUp AI: Achats d’occasion,ios,1,2026-12-17
+735,Clara - AI Receptionist,android,6,2026-12-17
+736,AI Hairstyle & Hair Cut Editor,android,8,2026-12-17
+737,画像生成AI AIイラスト AIアート - TryArt,android,36,2026-12-17
+738,競馬予想AI - UMADAN,ios,13,2026-12-17
+739,Riff: AI Outfit Editor,android,-18,2026-12-17
+740,Beautify: AI Hairstyle Try On,android,6,2026-12-17
+741,AI Tattoo：Tattoo Design Maker,ios,-18,2026-12-17
+742,AI Listing Assistant,ios,-11,2026-12-17
+743,AIマインドクリップ,ios,-68,2026-12-17
+744,AI Baby Photoshoot,android,-16,2026-12-17
+745,DoloPlanet– AI Romance Game,android,8,2026-12-17
+746,Interior AI - Home Design,ios,new,2026-12-17
+747,Meki-推しと話せるAIチャット,ios,2,2026-12-17
+748,Nomi: AI Friend to Talk To,android,9,2026-12-17
+749,VibeKit - AI App Builder,ios,-9,2026-12-17
+750,AI Art & Image Generator: Gala,ios,8,2026-12-17
+751,Commure - AI Medical Scribe,ios,-25,2026-12-17
+752,AI Home Design: Decor Interior,ios,23,2026-12-17
+753,FaceChecker: FaceScore・Ratings,android,7,2026-12-17
+754,"라씨매매비서-대한민국대표AI, 매매신호, 주식투자필수앱",android,7,2026-12-17
+755,動画生成AI - TryVideo,ios,-30,2026-12-17
+756,HomeGPT: AI Interior Design,android,6,2026-12-17
+757,FlyAds - AI Video Ads Maker,ios,-10,2026-12-17
+758,Lovyn - AI You'll Love,ios,5,2026-12-17
+759,MoneyVoz - Música com IA,ios,5,2026-12-17
+760,GameForge AI: Code & Build,ios,6,2026-12-17
+761,Decor AI: Remodel Home Design,ios,6,2026-12-17
+762,３秒敬語 - ３秒AIチャット,ios,7,2026-12-17
+763,MedGPT,ios,22,2026-12-17
+764,秘密のAI彼氏 - DoloPlanet,ios,6,2026-12-17
+765,Freed: AI Medical Scribe,ios,6,2026-12-17
+766,Dicte: Assistant IA réunions,ios+android,6,2026-12-17
+767,Fitty: AI Try On Clothes,ios,30,2026-12-17
+768,Xpic Ai:Photo&Video Maker,android,-3,2026-12-17
+769,Vibe Code: AI Code Generator,ios,8,2026-12-17
+770,Mobile IDE：AIアプリ作成＆コード生成,ios,8,2026-12-17
+771,"Base44 IDE, AI Code Assistant",ios,8,2026-12-17
+772,MENS AI - 男性向けマッチングアプリ写真加工,ios,-100,2026-12-17
+773,AI Receptionist — SkipCalls,android,7,2026-12-17
+774,OnSpace AI: Mobile App Builder,ios,7,2026-12-17
+775,AI App Builder - FlutterPilot,ios,7,2026-12-17
+776,PreLoved AI: Vinted Listings,ios,8,2026-12-17
+777,VidEffect: AI Video Effects,ios,9,2026-12-17
+778,AI Clothes Try-On: DressTry,ios,9,2026-12-17
+779,Vibecode AI Website Builder,ios,10,2026-12-17
+780,Nano AI - for Ollama,ios,10,2026-12-17
+781,競艇AI予想 - ボートレース予想アプリ,ios,11,2026-12-17
+782,お宝鑑定 - 写真1枚で買取相場・値段をAI査定,ios,11,2026-12-17
+783,Geeps: AI Chat BYOK,ios,13,2026-12-17
+784,"AI Content Detector, Humanizer",ios,14,2026-12-17
+785,Smart Chatbot & AI Assistant,ios,14,2026-12-17
+786,VidImg | AI Photo & Video,android,8,2026-12-17
+787,AI App Builder: AppForceStudio,ios,14,2026-12-17
+788,Prompt It Your AI Prompt Vault,ios,14,2026-12-17
+789,SpecFit: Brillen-Anprobe KI,ios,14,2026-12-17
+790,LLMAPI: AI Chat & API,ios,14,2026-12-17
+791,Fambot: AI Family Assistant,android,-15,2026-12-17
