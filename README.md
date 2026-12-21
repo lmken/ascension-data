@@ -1,5 +1,3 @@
-<!-- README copy: Ascension Writer (site-copy/repo-1.md, Oct 25, 2026), with the Engineer's TODO fills as edited by the Writer. -->
-
 # Ascension open data
 
 Daily and weekly ranks of consumer AI apps from [Ascension](https://ascension.fyi), a daily leaderboard that blends the App Store and Google Play charts into one board. This repo mirrors the open-data files listed in [ascension.fyi/data/index.json](https://ascension.fyi/data/index.json). Download links and citation help are on the [press page](https://ascension.fyi/press/).
@@ -32,6 +30,21 @@ CSV and JSON files share the same five fields. JSON files also carry a `meta` ob
 | `platform` | `ios`, `android`, or `ios+android`. An app on both stores is ranked once. |
 | `change` | Places moved since the previous day (weekly files: previous week). Positive means up. `new` if the app wasn't on the previous board. Empty (null in JSON) if there's no comparable earlier board. |
 | `date` | Daily files: the day in US Eastern time. Weekly files: the Monday of the week. Both YYYY-MM-DD. |
+
+## MCP server
+
+Ascension also offers a read-only MCP server at [https://ascension.fyi/mcp](https://ascension.fyi/mcp), listed as `fyi.ascension/leaderboard`. It works with Claude, ChatGPT, Cursor, and any app that supports MCP servers over streamable HTTP. No account or key is needed, and it returns ranks only.
+
+It has six read-only tools:
+
+- `top_apps`: the top apps on today's board or the latest frozen week.
+- `app_rank`: one app's rank today and in the latest frozen week.
+- `movers`: apps that climbed, dropped, joined, or left the board.
+- `compare_apps`: compares two or three apps.
+- `category_leaders`: the leading apps in a category.
+- `state_of_ai`: a monthly report's findings, key figures, top 10, and biggest climbers.
+
+Setup notes: [ascension.fyi/ai/](https://ascension.fyi/ai/)
 
 ## License
 
