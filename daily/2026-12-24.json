@@ -1,0 +1,5626 @@
+{
+ "meta": {
+  "title": "Ascension daily AI app ranks, 2026-12-24",
+  "period": "daily",
+  "date": "2026-12-24",
+  "source": "Ascension",
+  "url": "https://ascension.fyi/data/daily/2026-12-24.json",
+  "attribution": "Data powered by Ascension (ascension.fyi)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_note": "The data is licensed under CC BY 4.0. You can share and adapt it, including for commercial use, as long as you credit it as \"Data powered by Ascension (ascension.fyi)\".",
+  "fields": [
+   "rank",
+   "app",
+   "platform",
+   "change",
+   "date"
+  ],
+  "last_updated": "2026-12-24",
+  "about": "Ascension (ascension.fyi) ranks consumer AI apps on one blended App Store and Google Play leaderboard, built from public store charts in 9 countries and updated daily at around 6 AM ET. Paid placements are always labeled and never change ranks. The data is free to reuse with credit under CC BY 4.0.",
+  "citation": "Data powered by Ascension (ascension.fyi), ranks as of Dec 24, 2026.",
+  "notes": "rank: position on the blended App Store + Google Play board of consumer AI apps. platform: ios, android, or ios+android. change: places moved since the previous day (positive = up), \"new\" if not on the previous board, null if there is no comparable previous day. date: the day in US Eastern time (YYYY-MM-DD)."
+ },
+ "rows": [
+  {
+   "rank": 1,
+   "app": "ChatGPT",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 2,
+   "app": "Google Gemini",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 3,
+   "app": "Grok",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 4,
+   "app": "Claude by Anthropic",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 5,
+   "app": "Muse from Meta",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 6,
+   "app": "Meta AI",
+   "platform": "ios+android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 7,
+   "app": "Suno - AI Music & Songs Maker",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 8,
+   "app": "Microsoft Copilot",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 9,
+   "app": "Emochi: Chat With Character",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 10,
+   "app": "Perplexity - Ask Anything",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 11,
+   "app": "VibeShort: AI Short Dramas",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 12,
+   "app": "Kling AI: AI Image&Video Maker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 13,
+   "app": "Remini - AI Photo Enhancer",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 14,
+   "app": "Seekee - AI Search & Assistant",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 15,
+   "app": "Supernova AI: Spoken English",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 16,
+   "app": "zeta - AI Story Chat",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 17,
+   "app": "ElevenLabs: AI Voice Generator",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 18,
+   "app": "PixVerse: AI Video Generator",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 19,
+   "app": "Manus AI: Video, Slides & Apps",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 20,
+   "app": "Gemini Notebook",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 21,
+   "app": "AI Chatbot - Nova",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 22,
+   "app": "Shots - AI Photo & Video Maker",
+   "platform": "ios+android",
+   "change": 34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 23,
+   "app": "Cantina: AI Video & Characters",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 24,
+   "app": "AI Music Video Maker - Mivi",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 25,
+   "app": "Mivora AI-Video & Image Maker",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 26,
+   "app": "Grok Bot",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 27,
+   "app": "Luzia: AI Assistant & Chat",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 28,
+   "app": "Facetune: Photo & Video Editor",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 29,
+   "app": "Google Flow",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 30,
+   "app": "BabyGenie - AI Baby Generator",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 31,
+   "app": "Chai: Chat AI Platform",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 32,
+   "app": "Chatbot App - AI Assistant",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 33,
+   "app": "Moises: The Musician's AI App",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 34,
+   "app": "Dola: Smart AI Assistant",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 35,
+   "app": "Tipsy: Live Your Story",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 36,
+   "app": "Gauth: AI Study Companion",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 37,
+   "app": "Claude Duet",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 38,
+   "app": "Chat AI: Ask Agent Anything",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 39,
+   "app": "Praktika – AI Language Tutor",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 40,
+   "app": "MePic－AI Photo Video Generator",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 41,
+   "app": "Refoto: AI Image & Video Maker",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 42,
+   "app": "Equal AI - Call Assistant",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 43,
+   "app": "ChatGO - AI Chat Assistant",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 44,
+   "app": "Chatbot AI Assistant - Genie",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 45,
+   "app": "Talkie: Creative AI Community",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 46,
+   "app": "MiraiMind - Create Your Own AI",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 47,
+   "app": "Photoroom: AI Photo & Video",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 48,
+   "app": "Donna AI Song & Music Maker",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 49,
+   "app": "Astra AI: Study & Exam Prep",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 50,
+   "app": "Zuvia AI - Video Art Maker",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 51,
+   "app": "Alice AI",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 52,
+   "app": "Color Pop: AI Coloring Book",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 53,
+   "app": "Character AI: Chat, Talk, Text",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 54,
+   "app": "Google Flow Music: AI Studio",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 55,
+   "app": "DeepSeek - AI Assistant",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 56,
+   "app": "Open Chat - AI bot app",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 57,
+   "app": "AI Video - AI Video Generator",
+   "platform": "ios+android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 58,
+   "app": "Phant AI: AI Video&image Maker",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 59,
+   "app": "Fluzy: Learn Language with AI",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 60,
+   "app": "Afizzy - AI Character Chat",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 61,
+   "app": "My Muse: Stream AI Short Drama",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 62,
+   "app": "Qwen - Alibaba AI Assistant",
+   "platform": "ios+android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 63,
+   "app": "AI Home Design: Interior DecAI",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 64,
+   "app": "Joko | Shopping IA & cashback",
+   "platform": "ios",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 65,
+   "app": "AI Video Generator - Clips AI",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 66,
+   "app": "Filmigo: AI Video Maker",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 67,
+   "app": "Hailuo AI: Image&Video Maker",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 68,
+   "app": "Speak English with Loora AI",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 69,
+   "app": "Runway: AI Image & Video",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 70,
+   "app": "Beatron - AI Music Maker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 71,
+   "app": "AI Song Maker: Soniva Music",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 72,
+   "app": "AI Catch: AI Video Generator",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 73,
+   "app": "AI Photo Video Maker, Enhancer",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 74,
+   "app": "ChatOn - AI Chat Bot Assistant",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 75,
+   "app": "HeyGen: AI Video Generator",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 76,
+   "app": "Translate AI - Live Translator",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 77,
+   "app": "AI Chatbot & Assistant - Jimmy",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 78,
+   "app": "Swerve: AI Chat & Stories",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 79,
+   "app": "Speak: Language Learning",
+   "platform": "ios+android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 80,
+   "app": "EMOCHI World: AI Story Chat",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 81,
+   "app": "Hypic - Photo Editor & AI Art",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 82,
+   "app": "AI Video Generator: Collart AI",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 83,
+   "app": "WHIF: Romance & BL AI Chat",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 84,
+   "app": "Summary - AI Note Taker",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 85,
+   "app": "Dulci: AI Interactive Story",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 86,
+   "app": "HiWaifu: AI Roleplay & Chat",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 87,
+   "app": "Chatbot AI - Search Assistant",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 88,
+   "app": "Pixelcut: AI Photo & Video",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 89,
+   "app": "EcoGPT",
+   "platform": "ios+android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 90,
+   "app": "Vidix-AI Photo Video Generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 91,
+   "app": "Stimuler AI: English Fluency",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 92,
+   "app": "Voices AI: Voice Changer",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 93,
+   "app": "Pollo AI: AI Video & Image",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 94,
+   "app": "AI Video Generator - AI Photo",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 95,
+   "app": "Leonardo.Ai - Image Generator",
+   "platform": "ios+android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 96,
+   "app": "Grammarly: AI Keyboard & Voice",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 97,
+   "app": "AI Video Generator Viddo Maker",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 98,
+   "app": "Transcribe Audio To Text",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 99,
+   "app": "AI Photo Generator: Muselab AI",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 100,
+   "app": "Captions: AI Edits Your Video",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 101,
+   "app": "UpFoto - AI Photo Enhancer",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 102,
+   "app": "Cal AI - Calorie Tracker",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 103,
+   "app": "AI Image Generator: ImagineArt",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 104,
+   "app": "AI Face Aging - Photo Editor",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 105,
+   "app": "AI Photo Beauty Editor Studio",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 106,
+   "app": "Hi Translate - Chat translator",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 107,
+   "app": "Gamma: AI Slides & PPT Maker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 108,
+   "app": "Precious: AI Baby Photoshoot",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 109,
+   "app": "AI Song Generator, Cover Music",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 110,
+   "app": "vivago.ai - AI Image & Video",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 111,
+   "app": "Home AI - AI Interior Design",
+   "platform": "ios+android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 112,
+   "app": "Reface: Face Swap, AI Headshot",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 113,
+   "app": "AI Chat・Ask Chatbot Assistant",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 114,
+   "app": "RepairBuddy: AI Repair & DIY",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 115,
+   "app": "AI Chat Assistant – ChatNow",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 116,
+   "app": "Zapia: Personal AI Assistant",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 117,
+   "app": "Beat.ly: AI music video maker",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 118,
+   "app": "Aspect: AI-Only Social Media",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 119,
+   "app": "Dance AI: AI Dance Video Maker",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 120,
+   "app": "Tarteel: AI Quran Memorization",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 121,
+   "app": "VideoGPT - AI Video Generator",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 122,
+   "app": "AI! Chatbot Agent－Ask & Chat",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 123,
+   "app": "PixAI: AI Anime Art Generator",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 124,
+   "app": "Nerd AI - Tutor & Math Helper",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 125,
+   "app": "Genspark AI Workspace",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 126,
+   "app": "Live Translator - AI Translate",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 127,
+   "app": "AI Music Video Generator: Yuna",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 128,
+   "app": "PhotoBoost - AI Photo Enhancer",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 129,
+   "app": "AI Art Generator，Photo Enhance",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 130,
+   "app": "Whispy AI: Create Your Story",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 131,
+   "app": "DanceHit: AI Dance Generator",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 132,
+   "app": "Enjoy - AI Town",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 133,
+   "app": "Scalio - Run Marketing 24/7",
+   "platform": "ios+android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 134,
+   "app": "WingAI: Your AI Wingman",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 135,
+   "app": "Alta Daily: Digital AI Closet",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 136,
+   "app": "Revive: AI Photo Animator",
+   "platform": "ios+android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 137,
+   "app": "Citrus 1 Tap Photo Enhancer AI",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 138,
+   "app": "Ocean AI: AI Chatbot & Ask AI",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 139,
+   "app": "Fantasia: AI chat, Story, Play",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 140,
+   "app": "Artvilize: AI Video Generator",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 141,
+   "app": "Cuddmi: AI Companion Chat",
+   "platform": "ios",
+   "change": 101,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 142,
+   "app": "AI Song Generator - Jukebox",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 143,
+   "app": "AI Chat - Ask your AI Chatbot",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 144,
+   "app": "AI Image Generator: Art Maker",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 145,
+   "app": "Cycle AI: Interactive Stories",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 146,
+   "app": "Mervious: AI Photo & Video Art",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 147,
+   "app": "Mistmere: AI Photo Video Maker",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 148,
+   "app": "Saylo: Your AI Creative World",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 149,
+   "app": "Winkit - AI Video Enhancer",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 150,
+   "app": "Mira - AI Chat & Companion",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 151,
+   "app": "Fliki: AI Video Generator",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 152,
+   "app": "Hula - AI Video Generator",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 153,
+   "app": "AI Baby Generator: Face Maker",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 154,
+   "app": "AI Photo Restore With Music",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 155,
+   "app": "AI Voice Chat Bot: Open Wisdom",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 156,
+   "app": "AI Video Editor - Vidma Cut AI",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 157,
+   "app": "ChatBox - AI Agent & Chatbot",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 158,
+   "app": "Linky AI: Chat, Play, Connect",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 159,
+   "app": "Hark Pro",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 160,
+   "app": "AI Voice: Text to Speech TTS",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 161,
+   "app": "MusicGPT - AI Song Generator",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 162,
+   "app": "AI Voice Changer・Sound Effects",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 163,
+   "app": "Tripo - AI 3D Model Generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 164,
+   "app": "AI Phone:Call&Voice Translator",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 165,
+   "app": "Kindroid: Your Personal AI",
+   "platform": "ios+android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 166,
+   "app": "Chacha - AI Anime Chat",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 167,
+   "app": "AI Image Generator: Edit Photo",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 168,
+   "app": "Rizz - AI Dating Assistant",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 169,
+   "app": "キャラぷ - 物語はキミ次第・AIチャット",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 170,
+   "app": "AI Photo Video Editor, Enhance",
+   "platform": "ios",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 171,
+   "app": "AI Music & Song Generator",
+   "platform": "android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 172,
+   "app": "Deep Think - AI Seek Chatbot",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 173,
+   "app": "Lensa AI: Photo Editor",
+   "platform": "ios+android",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 174,
+   "app": "Genora AI – Chat Bot Assistant",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 175,
+   "app": "Future Self™: AI Face Aging",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 176,
+   "app": "Chatbot - AI Smart Assistant",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 177,
+   "app": "PopMaker – Creator AI Tool",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 178,
+   "app": "AI Trend Photo Editor & Maker",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 179,
+   "app": "Captions AI: Videos Subtitles",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 180,
+   "app": "Friends – Raise AI Companions",
+   "platform": "android",
+   "change": 169,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 181,
+   "app": "ModsTune – AI Car Designer",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 182,
+   "app": "HairGenie: AI Hairstyle Try-On",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 183,
+   "app": "GIO: AI Headshot Generator",
+   "platform": "ios+android",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 184,
+   "app": "AI Video Enhancer & Editor",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 185,
+   "app": "AI Video Maker & Photo Editor",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 186,
+   "app": "BemoPix: AI Video Generator",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 187,
+   "app": "11XScore AI Football",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 188,
+   "app": "DancePop - AI Dance Video",
+   "platform": "android",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 189,
+   "app": "Intimate - AI Girlfriend",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 190,
+   "app": "Tattoo AI - Tattoo Design",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 191,
+   "app": "Plaud: AI Work Companion",
+   "platform": "ios+android",
+   "change": -42,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 192,
+   "app": "Captiono: AI Subtitles",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 193,
+   "app": "Question.AI - Chatbot&Math AI",
+   "platform": "ios+android",
+   "change": -31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 194,
+   "app": "Takallam AI: Learn Arabic",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 195,
+   "app": "Pocket - AI Personal Assistant",
+   "platform": "ios+android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 196,
+   "app": "Stemz: AI Tool for Musicians",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 197,
+   "app": "Melozi: AI Song, Music Maker",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 198,
+   "app": "AI Song Generator - Zona",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 199,
+   "app": "BodBot AI Workout Planner",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 200,
+   "app": "AI Video Generator: 3D AI Mix",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 201,
+   "app": "Fizzz: AI Chat & Stories",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 202,
+   "app": "Muvio - AI Music Video Maker",
+   "platform": "ios+android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 203,
+   "app": "AI GPT Generator-Text to Video",
+   "platform": "android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 204,
+   "app": "Venice AI",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 205,
+   "app": "Vera Health: AI for Clinicians",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 206,
+   "app": "Adapta",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 207,
+   "app": "Tressy: AI Hairstyle Try On",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 208,
+   "app": "Drma: AI Short Drama Maker",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 209,
+   "app": "AI Photo Editor - AI Morph",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 210,
+   "app": "ChatGO: AI Chatbot Assistant",
+   "platform": "android",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 211,
+   "app": "AI Home Design: Interior DecAI",
+   "platform": "ios",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 212,
+   "app": "Tuni: AI Music Video Maker",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 213,
+   "app": "AI Song Generator - Mozart",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 214,
+   "app": "Transkriptor - Speech to Text",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 215,
+   "app": "AI Video : Generator & Maker",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 216,
+   "app": "Anijam: AI Video Maker",
+   "platform": "android",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 217,
+   "app": "Poe - Fast AI Chat",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 218,
+   "app": "AI Video Generator: Livensa",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 219,
+   "app": "Sutunes: AI Music & Song Maker",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 220,
+   "app": "invideo: AI Video Editor",
+   "platform": "ios+android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 221,
+   "app": "Aippy: AI Game Maker",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 222,
+   "app": "AI Photo Generator: ARTA",
+   "platform": "ios",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 223,
+   "app": "GoPhoto:AI Photo & Video Maker",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 224,
+   "app": "Ball AI - Basketball Training",
+   "platform": "ios+android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 225,
+   "app": "Vincen - Your Super AI Agent",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 226,
+   "app": "MelodyCraft - AI Music Maker",
+   "platform": "android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 227,
+   "app": "AI Story Generator Novel Maker",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 228,
+   "app": "Posely: AI Car Photo & Video",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 229,
+   "app": "Famefy: AI Live Stream & Fans",
+   "platform": "ios",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 230,
+   "app": "ISEKAI ZERO: Anime AI Roleplay",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 231,
+   "app": "Rosytalk: AI Character Chat",
+   "platform": "android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 232,
+   "app": "Eraser: Removal Retouch Delete",
+   "platform": "ios",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 233,
+   "app": "Translator GO: AI Translate",
+   "platform": "ios+android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 234,
+   "app": "AI Image Generator - CreArt",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 235,
+   "app": "AI Music Video Generator:Enkio",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 236,
+   "app": "Soccer Tips AI - Scouter",
+   "platform": "android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 237,
+   "app": "Solvely - AI Study Tools",
+   "platform": "ios+android",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 238,
+   "app": "Liggo: Respuestas con IA",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 239,
+   "app": "iris Dating: Find Love with AI",
+   "platform": "android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 240,
+   "app": "AI Chatbot & Design Assistant",
+   "platform": "ios",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 241,
+   "app": "AI Video&AI Kiss&AI Hug-VidyAI",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 242,
+   "app": "Crushie AI",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 243,
+   "app": "Mitu AI: Prank Video Generator",
+   "platform": "android",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 244,
+   "app": "Popia Story: interactive world",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 245,
+   "app": "GenV - AI Video Generator",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 246,
+   "app": "Cartoon AI Photo Art Creator",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 247,
+   "app": "ChatLLM: AI Chat, Bot & Agent",
+   "platform": "ios+android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 248,
+   "app": "Flexi AI Tutor & Homework Help",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 249,
+   "app": "AI Video Generator - Vimo AI",
+   "platform": "ios+android",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 250,
+   "app": "Lovable: Build Apps With AI",
+   "platform": "ios",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 251,
+   "app": "AI Wicked",
+   "platform": "android",
+   "change": 123,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 252,
+   "app": "Lumy－AI Photo Video Generator",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 253,
+   "app": "Gravl: AI Personal Trainer",
+   "platform": "ios",
+   "change": -24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 254,
+   "app": "Miuci AI: AI Photo & Video Gen",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 255,
+   "app": "Renew - Old Photo Restoration",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 256,
+   "app": "Enkio AI Music Video Generator",
+   "platform": "ios",
+   "change": 149,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 257,
+   "app": "‎AI Remodel — Interior Design",
+   "platform": "ios",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 258,
+   "app": "AI Video Generator: 3D FlixAI",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 259,
+   "app": "AI Photo - Image Generator",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 260,
+   "app": "Quillbot: AI Writing Assistant",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 261,
+   "app": "Replit: AI for Work",
+   "platform": "ios+android",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 262,
+   "app": "Moescape: AI Character Chat",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 263,
+   "app": "MistyPix: AI Image Generator",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 264,
+   "app": "Momo: AI Photo & Video Maker",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 265,
+   "app": "Rythmix: AI Music & Song Maker",
+   "platform": "ios+android",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 266,
+   "app": "Logo Maker - AI Art Design",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 267,
+   "app": "Hazechat- AI Chat & Friends",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 268,
+   "app": "Chatbot AI Assistant ChatPrime",
+   "platform": "ios",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 269,
+   "app": "AI Home Design - Decor",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 270,
+   "app": "Vocal Remover & Stem Splitter",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 271,
+   "app": "AI Song & Lyric Generator",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 272,
+   "app": "Fish AI - AI Fishing App",
+   "platform": "ios",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 273,
+   "app": "Videoleap: AI Video Editor",
+   "platform": "android",
+   "change": 19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 274,
+   "app": "Dreamina AI: Image&Video Maker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 275,
+   "app": "Umagic: AI Video Generator",
+   "platform": "android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 276,
+   "app": "Hug My Younger Self AI",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 277,
+   "app": "AI Song: AI Music Generator",
+   "platform": "ios",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 278,
+   "app": "YearCam: AI Video Generator",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 279,
+   "app": "Captions AI - Auto Captions",
+   "platform": "android",
+   "change": 107,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 280,
+   "app": "Retake AI: Face & Photo Editor",
+   "platform": "ios+android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 281,
+   "app": "Meshy AI: 3D Print Model Maker",
+   "platform": "ios+android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 282,
+   "app": "Archo – AI Interior Design",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 283,
+   "app": "AI Translator: Voice & Screen",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 284,
+   "app": "Chatbot AI - Chat & Ask AI",
+   "platform": "android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 285,
+   "app": "AI Photo Enhancer and Remover",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 286,
+   "app": "Future Baby Generator, AI Baby",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 287,
+   "app": "Zeemo: AI Video&Auto Captions",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 288,
+   "app": "Kiva: AI Product Video & Ads",
+   "platform": "ios+android",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 289,
+   "app": "AI Face Styles: Photo Editor",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 290,
+   "app": "Remodel AI - Home Design",
+   "platform": "ios+android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 291,
+   "app": "Nexus - AI Video Generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 292,
+   "app": "Higgsfield: AI Video Maker・",
+   "platform": "ios",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 293,
+   "app": "ReShoot: AI Face Photo Editor",
+   "platform": "ios",
+   "change": -32,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 294,
+   "app": "Beautix - AI Hair Changer",
+   "platform": "android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 295,
+   "app": "Dressly: AI Outfit Maker",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 296,
+   "app": "Artplay AI Photo Video Editor",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 297,
+   "app": "SpeakApp AI: Sprache zu Text",
+   "platform": "ios",
+   "change": -32,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 298,
+   "app": "iLands: Raise Your Sole AI",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 299,
+   "app": "DreamShot - AI Image & Video",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 300,
+   "app": "Emberly: AI Photo Generator",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 301,
+   "app": "RoomGPT AI - Interior Design",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 302,
+   "app": "Notta-Transcribe Audio to Text",
+   "platform": "ios+android",
+   "change": -96,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 303,
+   "app": "MusicLab：AI Song & Music Video",
+   "platform": "ios+android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 304,
+   "app": "Days AI - AI Art & OC Creator",
+   "platform": "ios+android",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 305,
+   "app": "Model Face AI",
+   "platform": "android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 306,
+   "app": "Genius Art: Image AI Generator",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 307,
+   "app": "Plug AI: Texting Assistant",
+   "platform": "ios",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 308,
+   "app": "AI Chatbot: Pixi",
+   "platform": "ios",
+   "change": 141,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 309,
+   "app": "Gemoji: Emoji Maker - AI Emoji",
+   "platform": "ios",
+   "change": -28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 310,
+   "app": "Maison AI: Home Design",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 311,
+   "app": "AI Hair Style Studio: Try On",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 312,
+   "app": "AI Song Music Generator: Muzio",
+   "platform": "ios",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 313,
+   "app": "VocalMe: AI Music Generator",
+   "platform": "ios",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 314,
+   "app": "Lingox: AI Language Tutor",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 315,
+   "app": "Magnific: AI Image Generator",
+   "platform": "ios+android",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 316,
+   "app": "Photora - AI Family Maker",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 317,
+   "app": "OpusClip - AI Video Clipping",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 318,
+   "app": "Prompt Gallery - AI Prompts",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 319,
+   "app": "AI Remodel - Interior Design",
+   "platform": "android",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 320,
+   "app": "AIBoy - Virtual AI Boyfriend",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 321,
+   "app": "AI Photo Enhancer - PixLift",
+   "platform": "android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 322,
+   "app": "AI Photo Enhancer: Gen Art",
+   "platform": "android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 323,
+   "app": "Pose: Photo AI Video Generator",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 324,
+   "app": "Poppy:AI Roleplay Chat",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 325,
+   "app": "AI Photo - AI Video Generator",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 326,
+   "app": "AniFlow - AI Anime Video Maker",
+   "platform": "ios+android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 327,
+   "app": "AI Decor - AI Home Design",
+   "platform": "ios",
+   "change": -21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 328,
+   "app": "MoboDrama - AI Comic Dramas",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 329,
+   "app": "AI Translate - All language",
+   "platform": "android",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 330,
+   "app": "My Translator - AI Translate",
+   "platform": "ios",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 331,
+   "app": "KP AI Music & Song Maker",
+   "platform": "android",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 332,
+   "app": "Voxy : Your AI Friend",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 333,
+   "app": "Lynix: AI Photo & Video Maker",
+   "platform": "android",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 334,
+   "app": "Anijam：AI動画メーカー",
+   "platform": "ios",
+   "change": -134,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 335,
+   "app": "Melting – AI Romance Chat",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 336,
+   "app": "Arvin® - AI Logo Maker",
+   "platform": "ios+android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 337,
+   "app": "Quiz AI: AI Homework Helper",
+   "platform": "ios+android",
+   "change": -23,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 338,
+   "app": "Pippa - AI Roleplay & Chat",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 339,
+   "app": "SeaArt AI: Photo & Video Maker",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 340,
+   "app": "Landscape Design - AI Garden",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 341,
+   "app": "Base44: Build with AI",
+   "platform": "ios",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 342,
+   "app": "PhotoApp - AI Photo Enhancer",
+   "platform": "android",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 343,
+   "app": "NestAI: AI Home, Room Planner",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 344,
+   "app": "Vividix: AI Video & Photo",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 345,
+   "app": "FotoPro: AI Art, Image & Video",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 346,
+   "app": "Piclux: AI Photo Studio",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 347,
+   "app": "Zurna: AI Song & Music Video",
+   "platform": "ios+android",
+   "change": 51,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 348,
+   "app": "Minds - Authentic Intelligence",
+   "platform": "ios",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 349,
+   "app": "Ai Image To Video Generator",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 350,
+   "app": "Okudu AI - Create stories",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 351,
+   "app": "SpeakEasy: AI English Speaking",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 352,
+   "app": "Genix Art: AI Art Generator",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 353,
+   "app": "Heidi — AI Care Partner",
+   "platform": "ios",
+   "change": -21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 354,
+   "app": "AI Movie Maker - Filmit",
+   "platform": "ios",
+   "change": -25,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 355,
+   "app": "Rendio - AI Romance Studio",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 356,
+   "app": "Genera: AI Video Generator",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 357,
+   "app": "Pixlure - AI Art Effects",
+   "platform": "ios",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 358,
+   "app": "Vyrid - AI Photo Maker",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 359,
+   "app": "ReStyle - Penteado IA Virtual",
+   "platform": "ios",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 360,
+   "app": "CoeFont通訳 - 音声翻訳・AI同時通訳アプリ",
+   "platform": "ios",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 361,
+   "app": "AI Photo Generator - AURA AI",
+   "platform": "android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 362,
+   "app": "Nomi: AI Companion with a Soul",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 363,
+   "app": "似顔絵アプリ、写真イラスト化 、動画生成ai :Picora",
+   "platform": "ios",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 364,
+   "app": "Sondo - AI Music Video & AI MV",
+   "platform": "ios+android",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 365,
+   "app": "MyTunes : AI Music Generator",
+   "platform": "ios",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 366,
+   "app": "Landscape Design - AI Garden",
+   "platform": "ios+android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 367,
+   "app": "Deco - AI Home Design",
+   "platform": "ios+android",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 368,
+   "app": "Lumpix - AI Photo Generator",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 369,
+   "app": "AI Music: Song & Voice Maker",
+   "platform": "ios",
+   "change": -28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 370,
+   "app": "AI Marvels - AI Photo & Video",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 371,
+   "app": "Vexa: AI Video & Photo Maker",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 372,
+   "app": "Pavo - AI Image & Video Maker",
+   "platform": "ios+android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 373,
+   "app": "Artisol - AI Video Generator",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 374,
+   "app": "Honeydew: Recipes & Meal Plans",
+   "platform": "ios",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 375,
+   "app": "Home Style AI: Interior Design",
+   "platform": "ios",
+   "change": -22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 376,
+   "app": "Vozo AI Video Translator & Dub",
+   "platform": "android",
+   "change": 45,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 377,
+   "app": "Her.AI - Funny Chat Friend",
+   "platform": "android",
+   "change": 35,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 378,
+   "app": "AI Mirror: AI Photo & Video",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 379,
+   "app": "Treblo - AI Music",
+   "platform": "ios",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 380,
+   "app": "Chat Smith: AI Chatbot & Agent",
+   "platform": "ios+android",
+   "change": 28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 381,
+   "app": "Ask Me Anything - AI Chatbot",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 382,
+   "app": "ALLCRIC-AI Cricket Predictions",
+   "platform": "ios+android",
+   "change": -19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 383,
+   "app": "AI Song Generator - Zona",
+   "platform": "ios",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 384,
+   "app": "Roop AI",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 385,
+   "app": "MagicLight:AI Long Video Maker",
+   "platform": "ios+android",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 386,
+   "app": "Shortoo - AI Dramas & Comics",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 387,
+   "app": "PocketPal AI",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 388,
+   "app": "AI Voice to Text - Superflow",
+   "platform": "ios+android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 389,
+   "app": "niji・journey - AI Anime Art",
+   "platform": "ios+android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 390,
+   "app": "CoinScope: AI Identifier",
+   "platform": "android",
+   "change": 17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 391,
+   "app": "Remove Objects:AI Photo Editor",
+   "platform": "ios",
+   "change": 211,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 392,
+   "app": "Spellai - AI Art Maker",
+   "platform": "android",
+   "change": 41,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 393,
+   "app": "Framly - AI Photo Video Maker",
+   "platform": "android",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 394,
+   "app": "Flixart - AI Photo Generator",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 395,
+   "app": "AI Art Magic - Photo Creator",
+   "platform": "android",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 396,
+   "app": "Mods: AI Car Designer & Tuning",
+   "platform": "ios",
+   "change": -27,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 397,
+   "app": "RotoBot - AI Sports Insights",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 398,
+   "app": "Try Hairstyles-AI Change Color",
+   "platform": "android",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 399,
+   "app": "AI Photo Studio: Art Magic",
+   "platform": "android",
+   "change": 29,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 400,
+   "app": "Makaan AI",
+   "platform": "android",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 401,
+   "app": "ReelMe: AI Photo & Video",
+   "platform": "ios",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 402,
+   "app": "AI Photo Lab: Generate & Edit",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 403,
+   "app": "Song AI: AI Song Generator",
+   "platform": "ios",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 404,
+   "app": "AI Music Video Generator・Shoom",
+   "platform": "ios",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 405,
+   "app": "MagicLook AI",
+   "platform": "ios",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 406,
+   "app": "Character AI Photo Generator",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 407,
+   "app": "Penny Stocks AI Screener Bot",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 408,
+   "app": "EpNova-AI Dramas Video Maker",
+   "platform": "android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 409,
+   "app": "FreeMilk: Unlimited AI Coding",
+   "platform": "ios",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 410,
+   "app": "Lumo by Proton",
+   "platform": "ios+android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 411,
+   "app": "Rosie-Fancy AI Chatbot",
+   "platform": "android",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 412,
+   "app": "Tyvix - AI Song Generator",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 413,
+   "app": "IF Drama Chat: AI Video",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 414,
+   "app": "OnStage: Vidéo Pub Produit IA",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 415,
+   "app": "MV AI Song Music Video Maker",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 416,
+   "app": "AIアシスタントくん - 宿題・悩み相談もOKな日本語AI",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 417,
+   "app": "AI英会話 無限にトークできる-エンドレス",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 418,
+   "app": "TransGull - AI Live Translator",
+   "platform": "android",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 419,
+   "app": "Artspire: AI Video Generator",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 420,
+   "app": "AI Catch: AI Video Generator",
+   "platform": "ios",
+   "change": -19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 421,
+   "app": "Casanova AI: Rizz Assistant",
+   "platform": "android",
+   "change": 24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 422,
+   "app": "Ruby-AI Mate Now",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 423,
+   "app": "SynClub:AI Chat & Make Friends",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 424,
+   "app": "Luvlinx - AIキャラチャットで彼氏や恋人と会話",
+   "platform": "ios",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 425,
+   "app": "Jolie-AI Chat Story",
+   "platform": "android",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 426,
+   "app": "AI Photo Try On - Clothes Swap",
+   "platform": "android",
+   "change": 83,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 427,
+   "app": "Sundar AI: AI Photo Maker",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 428,
+   "app": "Spaace It: AI Interior Design",
+   "platform": "android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 429,
+   "app": "Creati：AI Image Video Maker",
+   "platform": "android",
+   "change": 29,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 430,
+   "app": "Chat AI 5: AI Agent & Video",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 431,
+   "app": "Midas: AI Car Modification",
+   "platform": "android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 432,
+   "app": "CozyAI - AI Home Design",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 433,
+   "app": "Keily-AI Soulmate Chat",
+   "platform": "android",
+   "change": -22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 434,
+   "app": "Woola - AI Photo Enhancer",
+   "platform": "android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 435,
+   "app": "Persona AI: Chat, Story, Play",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 436,
+   "app": "AI Video Generator",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 437,
+   "app": "Genie: AI Photo Video Editor",
+   "platform": "android",
+   "change": 137,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 438,
+   "app": "Mureka: AI Radio & Music Maker",
+   "platform": "ios+android",
+   "change": -49,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 439,
+   "app": "Comu: KI-Sprachrekorder",
+   "platform": "ios",
+   "change": -46,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 440,
+   "app": "Sweet AI - Chat Dreams",
+   "platform": "android",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 441,
+   "app": "AI Generator - Photo Revive",
+   "platform": "ios",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 442,
+   "app": "Hairify - AI Hairstyle Try On",
+   "platform": "ios",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 443,
+   "app": "Trade AI: Chart AI Analysis",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 444,
+   "app": "Decor AI: AI Interior Design",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 445,
+   "app": "Wave AI Note Taker & Recorder",
+   "platform": "ios+android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 446,
+   "app": "Face Swap Video - Faceswap AI",
+   "platform": "android",
+   "change": -79,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 447,
+   "app": "ラビダビ - AIキャラとロールプレイチャット",
+   "platform": "ios",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 448,
+   "app": "Lumina - Your AI Confidant",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 449,
+   "app": "Lumera AI: Food Video Maker",
+   "platform": "ios",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 450,
+   "app": "LoveMode: Pretty AI Girlfriend",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 451,
+   "app": "AI Car Modifications - CarMod",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 452,
+   "app": "AI Chat, Live Your Story: Niru",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 453,
+   "app": "AI Song & Music Maker-Musicful",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 454,
+   "app": "RevReel: AI Car Edits",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 455,
+   "app": "AI Siren",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 456,
+   "app": "Cotomo（コトモ：AIチャット・おしゃべりAI）",
+   "platform": "ios",
+   "change": 60,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 457,
+   "app": "Age Changer - Future Face AI",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 458,
+   "app": "DaVinci - Image Generator AI",
+   "platform": "android",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 459,
+   "app": "TiKie: AI Fantasy & Roleplay",
+   "platform": "android",
+   "change": 38,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 460,
+   "app": "Hangjam: AI Chat and Roleplay",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 461,
+   "app": "AI Home Decor-Interior Design",
+   "platform": "ios",
+   "change": 42,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 462,
+   "app": "TipsPro AI: Match Prediction",
+   "platform": "android",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 463,
+   "app": "Brainly: AI Homework Helper",
+   "platform": "ios+android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 464,
+   "app": "AI Home Design: Room Decor",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 465,
+   "app": "Socratic AI - Homework Helper",
+   "platform": "ios",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 466,
+   "app": "DeepZik | AI music generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 467,
+   "app": "Melia-Soulmate AI Friend",
+   "platform": "android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 468,
+   "app": "Home Guru- AI Interior Design",
+   "platform": "android",
+   "change": -64,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 469,
+   "app": "Logo Maker - AI Art Design",
+   "platform": "ios",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 470,
+   "app": "AI Photo Creator: Art Magic",
+   "platform": "android",
+   "change": 14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 471,
+   "app": "画像生成AI AIイラスト AIアート - TryArt",
+   "platform": "ios",
+   "change": 40,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 472,
+   "app": "Room Design AI: Home Decor",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 473,
+   "app": "Easy Prompt - Ai Video Prompt",
+   "platform": "android",
+   "change": 31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 474,
+   "app": "Character.Me: AI Chat & Story",
+   "platform": "android",
+   "change": 26,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 475,
+   "app": "Fravix - AI Photo Generator",
+   "platform": "android",
+   "change": 24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 476,
+   "app": "AI Video Generator Photo Maker",
+   "platform": "android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 477,
+   "app": "Talk AI : Traducteur Vocal",
+   "platform": "ios",
+   "change": -26,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 478,
+   "app": "Note AI: Smart Note Taker",
+   "platform": "ios+android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 479,
+   "app": "Rymo: AI Music Video Maker",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 480,
+   "app": "Designest: AI Home Design",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 481,
+   "app": "SongAI - AI Music Generator",
+   "platform": "android",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 482,
+   "app": "Narrator's Voice - TTS",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 483,
+   "app": "Vikk - AI Lawyer & Legal Help",
+   "platform": "android",
+   "change": 32,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 484,
+   "app": "PerfectSkin - AI Skin Coach",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 485,
+   "app": "FaceTrix: AI Video Generator",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 486,
+   "app": "Toki",
+   "platform": "android",
+   "change": 19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 487,
+   "app": "AI Background Remover - Eraser",
+   "platform": "ios",
+   "change": 81,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 488,
+   "app": "Dream Girl : Chat AI",
+   "platform": "android",
+   "change": -24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 489,
+   "app": "Anime Filter - Photo to Anime",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 490,
+   "app": "VifunAI : AI Video Generator",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 491,
+   "app": "DeepLove AI：Dream AI Love Chat",
+   "platform": "android",
+   "change": 40,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 492,
+   "app": "Ripple: AI Fishing Assistant",
+   "platform": "android",
+   "change": 25,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 493,
+   "app": "ARTA: AI Art & Photo Generator",
+   "platform": "android",
+   "change": 28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 494,
+   "app": "Remodel AI - Home Design",
+   "platform": "android",
+   "change": -19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 495,
+   "app": "FaceAlly: AI Baby & Age Editor",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 496,
+   "app": "AIイラスト,画像生成,消しゴムマジック - Pictor",
+   "platform": "ios+android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 497,
+   "app": "Cry Analyzer AI Baby Tracker",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 498,
+   "app": "Chat Me : Talk to Her AI",
+   "platform": "android",
+   "change": 50,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 499,
+   "app": "Offload AI",
+   "platform": "ios",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 500,
+   "app": "Replika: My AI Friend",
+   "platform": "ios+android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 501,
+   "app": "GolfFix AI Golf Swing Analyzer",
+   "platform": "ios+android",
+   "change": -35,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 502,
+   "app": "Roomly - AI Interior Design",
+   "platform": "ios",
+   "change": -24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 503,
+   "app": "WOMBO Dream - AI Art Generator",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 504,
+   "app": "AiFans: AI That Feels Real",
+   "platform": "ios",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 505,
+   "app": "Outfityz: AI Outfit Swap",
+   "platform": "android",
+   "change": 32,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 506,
+   "app": "Stem Split - Mixing Station",
+   "platform": "ios",
+   "change": -47,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 507,
+   "app": "AI Logo Maker, AI Design: Hexa",
+   "platform": "ios+android",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 508,
+   "app": "Code AI - Chatbot IA português",
+   "platform": "ios",
+   "change": -36,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 509,
+   "app": "Faceplay: AI Video Photo Maker",
+   "platform": "android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 510,
+   "app": "Pixelup - AI Photo Enhancer",
+   "platform": "android",
+   "change": 48,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 511,
+   "app": "Shoom・AI Music Video Generator",
+   "platform": "android",
+   "change": 76,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 512,
+   "app": "カロミー：ダイエット・AIカロリー計算＆食事記録・体重管理",
+   "platform": "ios",
+   "change": -51,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 513,
+   "app": "Sprachmemos & Transkription",
+   "platform": "ios",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 514,
+   "app": "dotdotdot: AI Romance, Stories",
+   "platform": "android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 515,
+   "app": "AI Video Generator : SelfyzAI+",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 516,
+   "app": "Hype AI - AI Photo & Video",
+   "platform": "android",
+   "change": 31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 517,
+   "app": "AI Music Generator PRO X",
+   "platform": "ios",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 518,
+   "app": "Trend AI - Happy Chat Anytime",
+   "platform": "android",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 519,
+   "app": "Suka:AI Character&AI Story",
+   "platform": "android",
+   "change": 31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 520,
+   "app": "AI Car Mods: Modify & Designer",
+   "platform": "ios",
+   "change": -49,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 521,
+   "app": "Honey & Roleplay AI Chatbot",
+   "platform": "android",
+   "change": 23,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 522,
+   "app": "Avenlo – AI Character Chat",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 523,
+   "app": "SnapHome: AI Interior Design",
+   "platform": "android",
+   "change": 30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 524,
+   "app": "GummiVio: AI Video Generator",
+   "platform": "android",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 525,
+   "app": "AI Video Generator - LUHM",
+   "platform": "ios",
+   "change": -49,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 526,
+   "app": "Mojify: AI Emoji Maker",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 527,
+   "app": "Ora AI: Générateur d’images IA",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 528,
+   "app": "Tattooist: AI Tattoo Generator",
+   "platform": "ios+android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 529,
+   "app": "SelfyzAI: AI Video Generator",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 530,
+   "app": "starryai - AI Art Generator",
+   "platform": "ios+android",
+   "change": -61,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 531,
+   "app": "Remodel AI - Home Room Design",
+   "platform": "ios",
+   "change": 108,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 532,
+   "app": "Minutes: AI Meeting Note Taker",
+   "platform": "ios",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 533,
+   "app": "HairHunt: AI Hairstyle Try-On",
+   "platform": "android",
+   "change": -146,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 534,
+   "app": "Rithmm: AI Sports Predictions",
+   "platform": "ios+android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 535,
+   "app": "Bella-Anime AI Friend",
+   "platform": "android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 536,
+   "app": "Music AI: MV Video Generator",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 537,
+   "app": "AI音楽生成器 & AI作曲 - Sonus",
+   "platform": "ios",
+   "change": -52,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 538,
+   "app": "RoleCard.AI: AI Chat Companion",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 539,
+   "app": "FANCLメンバーズ/お買い物・スキンメイト・AI肌測定",
+   "platform": "android",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 540,
+   "app": "Wonder - AI Art Generator",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 541,
+   "app": "One More Shot - AI Music Video",
+   "platform": "ios",
+   "change": -28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 542,
+   "app": "AI Photo Generator－Enhance Pic",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 543,
+   "app": "Ideogram AI - Image Generator",
+   "platform": "ios",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 544,
+   "app": "AI Photos & Video Maker App",
+   "platform": "android",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 545,
+   "app": "Sparkle - Anime GF AI",
+   "platform": "android",
+   "change": -25,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 546,
+   "app": "House AI: AI Room Design, Home",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 547,
+   "app": "Gênio IA: Gravador de aulas",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 548,
+   "app": "rackline.ai - AI Deer Scoring",
+   "platform": "ios+android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 549,
+   "app": "Vetted AI Smart Shopping Agent",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 550,
+   "app": "AI Maker: Photo Video Creator",
+   "platform": "ios",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 551,
+   "app": "Stipop: AI Chat·Virtual Dating",
+   "platform": "android",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 552,
+   "app": "Home Interior Decor: AI Design",
+   "platform": "ios+android",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 553,
+   "app": "Songria — AI Song Generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 554,
+   "app": "Barebone - AI Stock Research",
+   "platform": "ios",
+   "change": 53,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 555,
+   "app": "LUNA | 月に住む英会話パートナー",
+   "platform": "ios",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 556,
+   "app": "Nano Banana AI: Pro Banana Ai",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 557,
+   "app": "Afterglow: AI Video Maker",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 558,
+   "app": "Songdio - AI音楽生成・作曲・カバー・AI MV",
+   "platform": "ios",
+   "change": 30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 559,
+   "app": "AI Outfit: Try On Clothes",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 560,
+   "app": "TattooInk: AI Tattoo Generator",
+   "platform": "android",
+   "change": 24,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 561,
+   "app": "Bestie AI（ベスティー）: 話して、癒やして、愛して",
+   "platform": "ios",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 562,
+   "app": "VibeMe AI: Playable Studio",
+   "platform": "android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 563,
+   "app": "AI Product Video & Ad - Pixury",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 564,
+   "app": "Poster maker AI : Banner Maker",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 565,
+   "app": "Cue: AI Note Taker & Recorder",
+   "platform": "ios",
+   "change": -36,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 566,
+   "app": "Chatlulu: AI Video & Photo",
+   "platform": "android",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 567,
+   "app": "Mozart AI: AI Music Studio",
+   "platform": "ios",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 568,
+   "app": "Decor AI: Room & Home Design",
+   "platform": "ios",
+   "change": 14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 569,
+   "app": "PixelChat - AI Character Chat",
+   "platform": "android",
+   "change": 42,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 570,
+   "app": "SingUp: AI Music Generator",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 571,
+   "app": "Miu Ai - KI Bild Generator",
+   "platform": "ios",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 572,
+   "app": "HairLook: AI Hairstyle Try On",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 573,
+   "app": "AI Logo Generator Logo Maker",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 574,
+   "app": "Animator - AI photo dance",
+   "platform": "android",
+   "change": -192,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 575,
+   "app": "Orvani: AI Video Generator",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 576,
+   "app": "Couple AI - AI Photo Generator",
+   "platform": "android",
+   "change": 17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 577,
+   "app": "Vidu - AI Video Generator",
+   "platform": "android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 578,
+   "app": "Garden AI - Landscape Design",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 579,
+   "app": "Heartwink AI",
+   "platform": "android",
+   "change": -91,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 580,
+   "app": "Anime AI - Photo Creator",
+   "platform": "android",
+   "change": -84,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 581,
+   "app": "DealUp AI: Buying Assistant",
+   "platform": "ios",
+   "change": 55,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 582,
+   "app": "AI Home Design - Ruma",
+   "platform": "ios",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 583,
+   "app": "Cute AI - Immersive Chat",
+   "platform": "android",
+   "change": 86,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 584,
+   "app": "ViralPet: AI Pet Video Maker",
+   "platform": "android",
+   "change": 28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 585,
+   "app": "AI Home Design - Interium",
+   "platform": "ios",
+   "change": -16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 586,
+   "app": "Arch - AI Home Design",
+   "platform": "ios+android",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 587,
+   "app": "BetGPT - Pronostics Foot IA",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 588,
+   "app": "People Finder AI Deep Search",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 589,
+   "app": "VIXO: AI Video Generator",
+   "platform": "ios",
+   "change": 26,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 590,
+   "app": "Renovate AI : Home Design",
+   "platform": "ios+android",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 591,
+   "app": "Friday: AI E-mail Assistant",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 592,
+   "app": "AIApply: AI Job Search & Apply",
+   "platform": "ios",
+   "change": -31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 593,
+   "app": "AI for Kids・Askie",
+   "platform": "android",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 594,
+   "app": "Plaitoon: AI Character Chat",
+   "platform": "ios",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 595,
+   "app": "Comics AI: Comic & Manga Maker",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 596,
+   "app": "MindLove-AI Story Joy",
+   "platform": "android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 597,
+   "app": "Kayo AI: Character Roleplay",
+   "platform": "android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 598,
+   "app": "Stencil AI - Tattoo Schablone",
+   "platform": "ios",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 599,
+   "app": "OneSearch: DeepSearch Finder",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 600,
+   "app": "PropGPT: AI Props Analysis",
+   "platform": "android",
+   "change": 29,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 601,
+   "app": "MyEdit: AI Image Generator",
+   "platform": "android",
+   "change": 37,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 602,
+   "app": "Dolly - Your AI Doll Girl Chat",
+   "platform": "android",
+   "change": 38,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 603,
+   "app": "Recraft: AI Images and Videos",
+   "platform": "ios",
+   "change": 32,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 604,
+   "app": "Plant Identifier - AI Plants",
+   "platform": "android",
+   "change": 50,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 605,
+   "app": "Mody : AI Car Modifications",
+   "platform": "ios",
+   "change": 50,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 606,
+   "app": "Veeo: Fast AI Video",
+   "platform": "android",
+   "change": -12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 607,
+   "app": "JoyClip AI",
+   "platform": "android",
+   "change": 37,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 608,
+   "app": "KissMe Ai Kiss Video Generator",
+   "platform": "android",
+   "change": 37,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 609,
+   "app": "AI動画・音楽: DoReMi",
+   "platform": "ios",
+   "change": 25,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 610,
+   "app": "Rebrand - AI Logo Maker",
+   "platform": "ios",
+   "change": -35,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 611,
+   "app": "AI Art Generator,Photo Enhance",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 612,
+   "app": "AI Video Generator - OpenVideo",
+   "platform": "ios",
+   "change": -76,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 613,
+   "app": "FaceMagic: AI Videos & Photos",
+   "platform": "android",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 614,
+   "app": "Botify AI: Chatbot & Companion",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 615,
+   "app": "AI Tattoo Design: ArtReel",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 616,
+   "app": "Interview Pilot: AI Copilot",
+   "platform": "ios",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 617,
+   "app": "GoGlow",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 618,
+   "app": "AI Fiesta",
+   "platform": "ios",
+   "change": 45,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 619,
+   "app": "Caveduck - AI Character Chat",
+   "platform": "android",
+   "change": 28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 620,
+   "app": "Guru AI | Solve any Exercise",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 621,
+   "app": "ビデオ消しゴム・動画消す: AI Object Eraser",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 622,
+   "app": "Langzy: AI Language Tutor",
+   "platform": "android",
+   "change": 10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 623,
+   "app": "Nano Home: AI Interior Design",
+   "platform": "android",
+   "change": 14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 624,
+   "app": "AI Music: Cover & Song Maker",
+   "platform": "android",
+   "change": 37,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 625,
+   "app": "Novel AI - AI Story Generator",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 626,
+   "app": "VocalMe Music: AI Cover Songs",
+   "platform": "android",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 627,
+   "app": "Flashloop: AI Video Generator",
+   "platform": "ios+android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 628,
+   "app": "Voice Changer AI Funny Effects",
+   "platform": "android",
+   "change": -65,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 629,
+   "app": "スタンプAI - ペットや子どもの写真1枚からスタンプ作成",
+   "platform": "ios",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 630,
+   "app": "Car AI: Modify, Tune & Design",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 631,
+   "app": "Lura AI: AI Photo Generator",
+   "platform": "android",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 632,
+   "app": "FARBA - AI Art Generator Image",
+   "platform": "ios",
+   "change": 11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 633,
+   "app": "Beatz: AI Song・Cover Generator",
+   "platform": "ios",
+   "change": -27,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 634,
+   "app": "Baby Gen: AI Face Generator",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 635,
+   "app": "Solmi: AI Music Video Maker",
+   "platform": "ios",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 636,
+   "app": "AI ChatBot Assistant - Cuda AI",
+   "platform": "android",
+   "change": -46,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 637,
+   "app": "Dawn AI - Avatar generator",
+   "platform": "ios",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 638,
+   "app": "Face Swap - Photo Editor AI",
+   "platform": "android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 639,
+   "app": "Flux AI: Video Photo Generator",
+   "platform": "ios",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 640,
+   "app": "Nuvori: AI Video Generator",
+   "platform": "android",
+   "change": -48,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 641,
+   "app": "Med GPT: Assistant médical IA",
+   "platform": "ios",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 642,
+   "app": "Pictora - AI Photo Generator",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 643,
+   "app": "MediSearch AI",
+   "platform": "ios",
+   "change": -17,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 644,
+   "app": "AI Video Generator - Vidmor",
+   "platform": "ios",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 645,
+   "app": "Ailo: IA de delivery do iFood",
+   "platform": "ios+android",
+   "change": -31,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 646,
+   "app": "Tattoo AI Designer & Generator",
+   "platform": "ios",
+   "change": 48,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 647,
+   "app": "ScoreGPT AI Football Predictor",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 648,
+   "app": "ReelMe: AI Video Generator",
+   "platform": "android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 649,
+   "app": "Smoothspeak: AI Dating Coach",
+   "platform": "android",
+   "change": 26,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 650,
+   "app": "ImagineArt: AI Video Generator",
+   "platform": "ios",
+   "change": -265,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 651,
+   "app": "AI Video Generator - Pixaflow",
+   "platform": "android",
+   "change": 25,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 652,
+   "app": "メローズ AI彼女・AI彼氏とAIキャラチャット・画像生成",
+   "platform": "ios+android",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 653,
+   "app": "DSeek - Your AI Assistant",
+   "platform": "ios+android",
+   "change": 33,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 654,
+   "app": "라씨매매비서-대한민국대표AI, 매매신호, 주식투자필수앱",
+   "platform": "android",
+   "change": 34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 655,
+   "app": "GG Predict: Pronostics Foot IA",
+   "platform": "ios",
+   "change": -34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 656,
+   "app": "Wann-AI Video&Image Generator",
+   "platform": "android",
+   "change": -28,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 657,
+   "app": "Sogni: AI Image, Video & Music",
+   "platform": "ios",
+   "change": 26,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 658,
+   "app": "Rosebud: AI Journal & Diary",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 659,
+   "app": "Magnet AI: Ton Coach Dating",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 660,
+   "app": "Bloomi: AI Friend with a Life",
+   "platform": "android",
+   "change": -27,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 661,
+   "app": "DigitalDream - AI Girlfriend",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 662,
+   "app": "Cost AI: Construction Estimate",
+   "platform": "android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 663,
+   "app": "AI画像生成アプリ&AI動画生成&AI写真-PixDream",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 664,
+   "app": "HomeMagic: AI Interior Design",
+   "platform": "android",
+   "change": 20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 665,
+   "app": "ThriftLens: AI Thrift Profit",
+   "platform": "ios",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 666,
+   "app": "ManPick: My Perfect AI",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 667,
+   "app": "SeeGen AI: Seedance 2.6 & 2.5",
+   "platform": "android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 668,
+   "app": "PolyBuzz AI Character Chat App",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 669,
+   "app": "Moment AI: Easy AI Video Maker",
+   "platform": "android",
+   "change": -9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 670,
+   "app": "Future Baby Generator - GenArt",
+   "platform": "android",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 671,
+   "app": "Movify: AI Video Generator",
+   "platform": "android",
+   "change": 18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 672,
+   "app": "MeMe AI: Anime Chat Story",
+   "platform": "ios",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 673,
+   "app": "AI Vista",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 674,
+   "app": "Solo - AI Marketing Team",
+   "platform": "ios+android",
+   "change": -8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 675,
+   "app": "AI Video Generator-HiCut",
+   "platform": "android",
+   "change": -72,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 676,
+   "app": "Man Ai Hairstyle Photo Editor",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 677,
+   "app": "AI Room Planner: Home Design",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 678,
+   "app": "AI Hairstyle & Hair Cut Editor",
+   "platform": "android",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 679,
+   "app": "Lens AI: Identify Anything",
+   "platform": "ios",
+   "change": 44,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 680,
+   "app": "GameForge AI: Code & Build",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 681,
+   "app": "Voice Back: AI text-to-speech",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 682,
+   "app": "AI Hair Try On & Color Changer",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 683,
+   "app": "動画生成AI - TryVideo",
+   "platform": "ios",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 684,
+   "app": "Sticky - AI Game Maker",
+   "platform": "ios",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 685,
+   "app": "Cut.Pro: Cortes e Vídeo com IA",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 686,
+   "app": "Homely: AI Home Decor",
+   "platform": "android",
+   "change": 23,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 687,
+   "app": "Dr.Oracle AI Medical Assistant",
+   "platform": "ios+android",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 688,
+   "app": "AI Image Generator & Editor !",
+   "platform": "ios+android",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 689,
+   "app": "AI Image Generator",
+   "platform": "android",
+   "change": 12,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 690,
+   "app": "AI illustration plus",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 691,
+   "app": "AI Video&AI Photo Maker-VidNex",
+   "platform": "android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 692,
+   "app": "MECH AI Mechanic: Car Repair",
+   "platform": "android",
+   "change": 29,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 693,
+   "app": "Kimi ‒ Your Personal AI Agent",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 694,
+   "app": "Solavie: Zimmer Einrichten KI",
+   "platform": "ios",
+   "change": 78,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 695,
+   "app": "LumaSprig: AI Photo Motion",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 696,
+   "app": "Highfield Video AI",
+   "platform": "ios",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 697,
+   "app": "Cosyra: AI Coding Agents",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 698,
+   "app": "「AutoMemoアプリ」自動で文字起こしができる",
+   "platform": "ios+android",
+   "change": 13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 699,
+   "app": "List My Closet: Preloved Value",
+   "platform": "ios",
+   "change": 76,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 700,
+   "app": "Remeshy: Impressão 3D IA",
+   "platform": "ios",
+   "change": 22,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 701,
+   "app": "LINNÉ LENS - かざすAI図鑑",
+   "platform": "ios",
+   "change": 34,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 702,
+   "app": "DALL E 3 AI Art Generator",
+   "platform": "ios",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 703,
+   "app": "Whisk AI / Whisk.ai",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 704,
+   "app": "Pushary: AI Agent Approvals",
+   "platform": "ios",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 705,
+   "app": "InFlux - AI Video Generator",
+   "platform": "android",
+   "change": -85,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 706,
+   "app": "Toonly: AI Story & Comic Maker",
+   "platform": "android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 707,
+   "app": "A!Spoon - AI献立・レシピ・食材管理",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 708,
+   "app": "Homely AI - Interior Design",
+   "platform": "ios",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 709,
+   "app": "Music AI - MV Video Generator",
+   "platform": "ios",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 710,
+   "app": "Vカメ - AIバーチャル試着",
+   "platform": "ios",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 711,
+   "app": "AI Avatar Creator & Cartoonify",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 712,
+   "app": "Mobile IDE for Antigravity AI",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 713,
+   "app": "Nsketch: Viral Video Generator",
+   "platform": "ios",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 714,
+   "app": "AI Home & Room Design: DecoAI",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 715,
+   "app": "Chartnote: AI Medical Scribe",
+   "platform": "ios",
+   "change": 9,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 716,
+   "app": "Pika - AI Video",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 717,
+   "app": "Dreamerland - AI Art & Video",
+   "platform": "ios",
+   "change": -30,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 718,
+   "app": "PPT AI: Presentation Maker App",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 719,
+   "app": "Design Home - AI Home Makeover",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 720,
+   "app": "AIイラスト - UniDream 無制限でAI絵描きアプリ",
+   "platform": "ios",
+   "change": -314,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 721,
+   "app": "画像生成AI AIイラスト AIアート - TryArt",
+   "platform": "android",
+   "change": 6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 722,
+   "app": "MadeYu 寐慾 - AI画像 & 動画生成",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 723,
+   "app": "KI-Videogenerator: Video-KI",
+   "platform": "ios",
+   "change": -19,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 724,
+   "app": "VidEffect-AI Effects Maker",
+   "platform": "android",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 725,
+   "app": "Xpic Ai:Photo&Video Maker",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 726,
+   "app": "一撃くん - ボートレース穴予想特化AI by マクール",
+   "platform": "ios",
+   "change": -44,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 727,
+   "app": "MoneyVoz - Música com IA",
+   "platform": "ios",
+   "change": 1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 728,
+   "app": "AI Video Generator - Vixel",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 729,
+   "app": "SUPPART: AI Image Creator",
+   "platform": "ios+android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 730,
+   "app": "Coloryz: AI Photo Editor",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 731,
+   "app": "AI Canvas - Gerador de arte",
+   "platform": "ios",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 732,
+   "app": "Fieldy - AI note taker",
+   "platform": "ios+android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 733,
+   "app": "IA Videos: AI Video Generator",
+   "platform": "ios",
+   "change": -35,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 734,
+   "app": "AI Hair Color Changer & Try On",
+   "platform": "android",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 735,
+   "app": "Roleplay Ai polybuzz-app guia",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 736,
+   "app": "AI Interior Design: Home Plan",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 737,
+   "app": "AI Clothes Changer - Adiz Ai",
+   "platform": "android",
+   "change": -20,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 738,
+   "app": "Dicte: Assistant IA réunions",
+   "platform": "ios+android",
+   "change": 7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 739,
+   "app": "Nose Job Simulator AI: Nosefix",
+   "platform": "android",
+   "change": 5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 740,
+   "app": "SeaArt AI アート作成",
+   "platform": "ios",
+   "change": 8,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 741,
+   "app": "Roomture: AI Interior Design",
+   "platform": "android",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 742,
+   "app": "AI Baby Photoshoot",
+   "platform": "android",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 743,
+   "app": "1min AI",
+   "platform": "ios",
+   "change": 37,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 744,
+   "app": "ECG Buddy | ECG Analysis AI",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 745,
+   "app": "Clara - AI Receptionist",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 746,
+   "app": "VidImg | AI Photo & Video",
+   "platform": "android",
+   "change": 21,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 747,
+   "app": "mimel :AIチャットで推しとの恋愛・夢小説を現実に",
+   "platform": "ios",
+   "change": -56,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 748,
+   "app": "競馬予想AI - UMADAN",
+   "platform": "ios+android",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 749,
+   "app": "HomeGPT: AI Interior Design",
+   "platform": "android",
+   "change": 4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 750,
+   "app": "Pixvi: AI Video & Image",
+   "platform": "android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 751,
+   "app": "AI Home Design: Decor Interior",
+   "platform": "ios",
+   "change": -14,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 752,
+   "app": "AI Tattoo Design: ArtReel",
+   "platform": "android",
+   "change": -193,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 753,
+   "app": "Beautify: AI Hairstyle Try On",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 754,
+   "app": "AI Real-time Translator",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 755,
+   "app": "FlyAds - AI Video Ads Maker",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 756,
+   "app": "AI Receptionist — SkipCalls",
+   "platform": "android",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 757,
+   "app": "Freed: AI Medical Scribe",
+   "platform": "ios",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 758,
+   "app": "DoloPlanet– AI Romance Game",
+   "platform": "android",
+   "change": -2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 759,
+   "app": "Interior AI - Home Design",
+   "platform": "ios",
+   "change": -236,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 760,
+   "app": "Artimind - AI Video Generator",
+   "platform": "ios",
+   "change": -11,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 761,
+   "app": "RolePlay PolyBuzz-AI Workflow",
+   "platform": "android",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 762,
+   "app": "Riff: AI Outfit Editor",
+   "platform": "ios+android",
+   "change": 16,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 763,
+   "app": "GGNote - AI耳コピ ギター・ベースTAB譜",
+   "platform": "ios",
+   "change": -13,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 764,
+   "app": "Meki-推しと話せるAIチャット",
+   "platform": "ios+android",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 765,
+   "app": "AI Listing Assistant",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 766,
+   "app": "AIマインドクリップ",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 767,
+   "app": "AI Tattoo：Tattoo Design Maker",
+   "platform": "ios",
+   "change": 15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 768,
+   "app": "Glora AI: Photo & Video Editor",
+   "platform": "android",
+   "change": -29,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 769,
+   "app": "Receitei: Receitas com IA",
+   "platform": "ios",
+   "change": -5,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 770,
+   "app": "FaceChecker: FaceScore・Ratings",
+   "platform": "android",
+   "change": -7,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 771,
+   "app": "Fambot: AI Family Assistant",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 772,
+   "app": "Lovyn - AI You'll Love",
+   "platform": "ios",
+   "change": -6,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 773,
+   "app": "Mobile IDE：AIアプリ作成＆コード生成",
+   "platform": "ios",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 774,
+   "app": "Decor AI: Remodel Home Design",
+   "platform": "ios",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 775,
+   "app": "３秒敬語 - ３秒AIチャット",
+   "platform": "ios",
+   "change": -4,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 776,
+   "app": "VibeKit - AI App Builder",
+   "platform": "ios",
+   "change": -3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 777,
+   "app": "Geeps: AI Chat BYOK",
+   "platform": "ios",
+   "change": -1,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 778,
+   "app": "PixClip: AI Video&Image Maker",
+   "platform": "android",
+   "change": -10,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 779,
+   "app": "LLMAPI: AI Chat & API",
+   "platform": "ios",
+   "change": 0,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 780,
+   "app": "Renovo: AI Home & Floor Plan",
+   "platform": "android",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 781,
+   "app": "Wapply : Emploi & CV par IA",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 782,
+   "app": "Vibe Code: AI Code Generator",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 783,
+   "app": "OnSpace AI: Mobile App Builder",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 784,
+   "app": "AI App Builder - FlutterPilot",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 785,
+   "app": "PreLoved AI: Vinted Listings",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 786,
+   "app": "秘密のAI彼氏 - DoloPlanet",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 787,
+   "app": "AI Clothes Try-On: DressTry",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 788,
+   "app": "Vibecode AI Website Builder",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 789,
+   "app": "Nano AI - for Ollama",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 790,
+   "app": "競艇AI予想 - ボートレース予想アプリ",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 791,
+   "app": "お宝鑑定 - 写真1枚で買取相場・値段をAI査定",
+   "platform": "ios",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 792,
+   "app": "Fitty: AI Try On Clothes",
+   "platform": "ios",
+   "change": -15,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 793,
+   "app": "AI Content Detector, Humanizer",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 794,
+   "app": "Smart Chatbot & AI Assistant",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 795,
+   "app": "Vidfig: AI Video Maker",
+   "platform": "android",
+   "change": 3,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 796,
+   "app": "AI App Builder: AppForceStudio",
+   "platform": "ios",
+   "change": "new",
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 797,
+   "app": "Prompt It Your AI Prompt Vault",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 798,
+   "app": "SpecFit - AI Glasses Try On",
+   "platform": "ios",
+   "change": 2,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 799,
+   "app": "MedGPT",
+   "platform": "ios+android",
+   "change": -18,
+   "date": "2026-12-24"
+  },
+  {
+   "rank": 800,
+   "app": "Sogni Create AI Generator",
+   "platform": "android",
+   "change": 1,
+   "date": "2026-12-24"
+  }
+ ]
+}
