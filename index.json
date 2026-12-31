@@ -13,9 +13,9 @@
   "change",
   "date"
  ],
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "about": "Ascension (ascension.fyi) ranks consumer AI apps on one blended App Store and Google Play leaderboard, built from public store charts in 9 countries and updated daily at around 6 AM ET. Paid placements are always labeled and never change ranks. The data is free to reuse with credit under CC BY 4.0.",
- "citation": "Data powered by Ascension (ascension.fyi), ranks as of Dec 30, 2026.",
+ "citation": "Data powered by Ascension (ascension.fyi), ranks as of Dec 31, 2026.",
  "scheme": {
   "daily": "https://ascension.fyi/data/daily/YYYY-MM-DD.{csv,json}",
   "daily_latest": "https://ascension.fyi/data/daily/latest.{csv,json}",
@@ -23,6 +23,12 @@
   "weekly_latest": "https://ascension.fyi/data/weekly/latest.{csv,json}"
  },
  "daily": [
+  {
+   "date": "2026-12-31",
+   "rows": 789,
+   "csv": "https://ascension.fyi/data/daily/2026-12-31.csv",
+   "json": "https://ascension.fyi/data/daily/2026-12-31.json"
+  },
   {
    "date": "2026-12-30",
    "rows": 799,
@@ -446,6 +452,12 @@
  ],
  "weekly": [
   {
+   "date": "2026-12-28",
+   "rows": 789,
+   "csv": "https://ascension.fyi/data/weekly/2026-12-28.csv",
+   "json": "https://ascension.fyi/data/weekly/2026-12-28.json"
+  },
+  {
    "date": "2026-12-21",
    "rows": 800,
    "csv": "https://ascension.fyi/data/weekly/2026-12-21.csv",
@@ -505,5 +517,6 @@
    "csv": "https://ascension.fyi/data/weekly/2026-10-19.csv",
    "json": "https://ascension.fyi/data/weekly/2026-10-19.json"
   }
- ]
+ ],
+ "ai_index": "/data/ai-index.json"
 }
